@@ -1,0 +1,37 @@
+{
+  "workspacePanelIconSize": "TILES",
+  "workspacePanelSortType": "CREATED",
+  "workspacePanelSortAscending": true,
+  "projectBrowserState": {
+    "expandedPaths": [
+      "[, popotatipo-mod]",
+      "[, popotatipo-mod, Source (Gradle)]",
+      "[, popotatipo-mod, Resources (Gradle)]",
+      "[, popotatipo-mod, Resources (Gradle), C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\assets]",
+      "[, popotatipo-mod, Resources (Gradle), C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\assets, C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\assets\\popotatipomod]",
+      "[, popotatipo-mod, Resources (Gradle), C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\assets, C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\assets\\popotatipomod, C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\assets\\popotatipomod\\lang]",
+      "[, popotatipo-mod, Resources (Gradle), C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\data]",
+      "[, popotatipo-mod, Resources (Gradle), C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\data, C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\data\\popotatipomod]",
+      "[, popotatipo-mod, Resources (Gradle), C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\data, C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\data\\popotatipomod, C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\data\\popotatipomod\\dimension]",
+      "[, popotatipo-mod, Resources (Gradle), C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\data, C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\data\\popotatipomod, C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\data\\popotatipomod\\dimension_type]",
+      "[, popotatipo-mod, Resources (Gradle), C:\\Users\\Lenovo\\MCreatorWorkspaces\\popotatipomod\\src\\main\\resources\\META-INF]"
+    ]
+  },
+  "leftDockState": {
+    "expandedDock": "project_browser",
+    "dockSizes": {
+      "project_browser": 280,
+      "local_history": 280
+    }
+  },
+  "rightDockState": {
+    "dockSizes": {}
+  },
+  "bottomDockState": {
+    "dockSizes": {
+      "console": 300,
+      "code_viewer": 300,
+      "debugger": 300
+    }
+  }
+}

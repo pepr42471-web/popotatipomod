@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "net.popotatipodevs.popotatipomod.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AllowMobCreativeAttackMixin",
+    "GennadiGorinShooterAttacksMixin",
+    "AllowSlimeSpectatorAttackMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8.4"
+}

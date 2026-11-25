@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "nether_wastes",
+  "spawners": {
+    "type": "popotatipomod:genadi_gorin_shooter",
+    "weight": 1,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

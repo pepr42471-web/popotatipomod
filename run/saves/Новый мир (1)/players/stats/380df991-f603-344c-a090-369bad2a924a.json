@@ -1,0 +1,52 @@
+{
+  "stats": {
+    "minecraft:killed_by": {
+      "popotatipomod:popotatipo": 6
+    },
+    "minecraft:used": {
+      "minecraft:stone": 5,
+      "popotatipomod:stew": 2,
+      "minecraft:breeze_spawn_egg": 1,
+      "minecraft:calibrated_sculk_sensor": 2,
+      "popotatipomod:popotatipo_spawn_egg": 17,
+      "minecraft:amethyst_block": 102,
+      "minecraft:bell": 9,
+      "popotatipomod:hammer": 53,
+      "minecraft:wolf_spawn_egg": 2,
+      "popotatipomod:genadi_gorin_spawn_egg": 5
+    },
+    "minecraft:killed": {
+      "popotatipomod:genadi_gorin": 4,
+      "popotatipomod:popotatipo": 4
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 5526,
+      "minecraft:walk_one_cm": 9140,
+      "minecraft:leave_game": 3,
+      "minecraft:mob_kills": 10,
+      "minecraft:damage_taken": 42050,
+      "minecraft:damage_dealt": 9066,
+      "minecraft:play_time": 10357,
+      "minecraft:jump": 21,
+      "minecraft:time_since_death": 2742,
+      "minecraft:drop": 1,
+      "minecraft:bell_ring": 17,
+      "minecraft:sprint_one_cm": 8198,
+      "minecraft:total_world_time": 10547,
+      "minecraft:fly_one_cm": 42465,
+      "minecraft:crouch_one_cm": 195,
+      "minecraft:sneak_time": 128,
+      "minecraft:deaths": 6
+    },
+    "minecraft:picked_up": {
+      "minecraft:wolf_spawn_egg": 128,
+      "popotatipomod:stew": 10,
+      "popotatipomod:popotatipo_spawn_egg": 64,
+      "popotatipomod:hammer": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:stone": 1
+    }
+  },
+  "DataVersion": 4790
+}

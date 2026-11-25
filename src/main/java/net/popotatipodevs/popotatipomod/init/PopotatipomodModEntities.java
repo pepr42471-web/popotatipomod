@@ -1,0 +1,66 @@
+package net.popotatipodevs.popotatipomod.init;
+
+import net.popotatipodevs.popotatipomod.entity.PopotatipoEntity;
+import net.popotatipodevs.popotatipomod.entity.GenadiGorinShooterEntity;
+import net.popotatipodevs.popotatipomod.entity.GenadiGorinEntity;
+import net.popotatipodevs.popotatipomod.entity.FlyingHammerEntity;
+import net.popotatipodevs.popotatipomod.PopotatipomodMod;
+
+import net.neoforged.neoforge.registries.DeferredRegister;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.event.entity.RegisterSpawnPlacementsEvent;
+import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+
+import net.minecraft.world.entity.MobCategory;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.minecraft.core.registries.Registries;
+
+@EventBusSubscriber
+public class PopotatipomodModEntities {
+	public static final DeferredRegister<EntityType<?>> REGISTRY = DeferredRegister.create(Registries.ENTITY_TYPE, PopotatipomodMod.MODID);
+	public static final DeferredHolder<EntityType<?>, EntityType<PopotatipoEntity>> POPOTATIPO = register("popotatipo",
+			EntityType.Builder.<PopotatipoEntity>of(PopotatipoEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.ridingOffset(-0.6f).notInPeaceful().sized(0.6f, 1.8f)
+
+	);
+	public static final DeferredHolder<EntityType<?>, EntityType<GenadiGorinEntity>> GENADI_GORIN = register("genadi_gorin",
+			EntityType.Builder.<GenadiGorinEntity>of(GenadiGorinEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.ridingOffset(-0.6f).notInPeaceful().sized(0.6f, 1.8f)
+
+	);
+	public static final DeferredHolder<EntityType<?>, EntityType<FlyingHammerEntity>> FLYING_HAMMER = register("flying_hammer",
+			EntityType.Builder.<FlyingHammerEntity>of(FlyingHammerEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
+	public static final DeferredHolder<EntityType<?>, EntityType<GenadiGorinShooterEntity>> GENADI_GORIN_SHOOTER = register("genadi_gorin_shooter",
+			EntityType.Builder.<GenadiGorinShooterEntity>of(GenadiGorinShooterEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.ridingOffset(-0.6f).notInPeaceful().sized(0.6f, 1.8f)
+
+	);
+
+	// Start of user code block custom entities
+	// End of user code block custom entities
+	private static <T extends Entity> DeferredHolder<EntityType<?>, EntityType<T>> register(String registryname, EntityType.Builder<T> entityTypeBuilder) {
+		return REGISTRY.register(registryname, () -> (EntityType<T>) entityTypeBuilder.build(ResourceKey.create(Registries.ENTITY_TYPE, Identifier.fromNamespaceAndPath(PopotatipomodMod.MODID, registryname))));
+	}
+
+	@SubscribeEvent
+	public static void init(RegisterSpawnPlacementsEvent event) {
+		PopotatipoEntity.init(event);
+		GenadiGorinEntity.init(event);
+		GenadiGorinShooterEntity.init(event);
+	}
+
+	@SubscribeEvent
+	public static void registerAttributes(EntityAttributeCreationEvent event) {
+		event.put(POPOTATIPO.get(), PopotatipoEntity.createAttributes().build());
+		event.put(GENADI_GORIN.get(), GenadiGorinEntity.createAttributes().build());
+		event.put(GENADI_GORIN_SHOOTER.get(), GenadiGorinShooterEntity.createAttributes().build());
+	}
+}

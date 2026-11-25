@@ -1,0 +1,50 @@
+/summon popotatipomod:flying_hammer ~ ~34 ~
+/summon popotatipomod:flying_hammer
+/summon popotatipomod:flying_hammer ~ ~34 ~
+/advancement revoke @s only popotatipomod:genadi_gorin_damage
+/summon popotatipomod:flying_hammer
+/summon popotatipomod:genadi_gorin_shooter
+/summon minecraft:creeper
+/summon minecraft:ghast
+/summon minecraft:warden
+/summon popotatipomod:genadi_gorin_shooter
+/summon minecraft:creeper
+/kill 37fdd4e1-dcea-4bd6-a705-002c841e095b
+/gamerule spawn_monsters true
+/time set minecraft:night
+/time set minecraft:midnight
+/gamerule spawn_monsters true
+/gamerule spawn_mobs true
+/gamerule spawn_monsters true
+/time set minecraft:day
+/summon popotatipomod:genadi_gorin_shooter
+/summon tnt
+/summon minecraft:lightning_bolt
+/summon popotatipomod:flying_hammer
+/summon popotatipomod:flying_hammer ~ ~2 ~
+/damage @s 0 minecraft:drown
+/damage @s 1 minecraft:drown
+/damage @s 0.01 minecraft:drown
+/damage @s 0.0000000000001 minecraft:drown
+/damage @s 0.000000000000000000000000001 minecraft:drown
+/damage @s 0.000000000000000000000000001 minecraft:explosion
+/damage @s 0.000000000000000000000000001 minecraft:generic_kill
+/damage @s -1 minecraft:generic_kill
+/damage @s 0.000000000000000000000000000000000000000000000000000000001 minecraft:generic_kill
+/damage @s 0.000000000000000000000000000000000000000000001 minecraft:generic_kill
+/summon popotatipomod:flying_hammer
+/kill 8739920d-34ab-4998-b25f-4fd13f48a06f
+/summon minecraft:lightning_bolt
+/kill c7e2103f-913a-4946-b289-74fa81e7c51c
+/kill 8d5652ed-eb5d-4607-81ac-3e66ad02ff6e
+/summon popotatipomod:flying_hammer
+/summon minecraft:iron_golem ~ ~ ~ {NoAI:1}
+/summon minecraft:wither ~ ~ ~ {NoAI:1}
+/summon minecraft:iron_golem ~ ~ ~ {NoAI:1}
+/summon minecraft:wither ~ ~ ~ {NoAI:1}
+/summon popotatipomod:flying_hammer
+/summon popotatipomod:flying_hammer ~ ~2 `
+/summon popotatipomod:flying_hammer ~ ~2 ~
+/gamerule spawn_mobs true
+/gamerule spawn_monsters true
+/time set minecraft:midnight

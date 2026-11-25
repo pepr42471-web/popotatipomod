@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "spawners": {
+    "type": "popotatipomod:genadi_gorin",
+    "weight": 100,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

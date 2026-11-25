@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 54,
+      "minecraft:walk_one_cm": 1553,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 7850,
+      "minecraft:play_time": 2174,
+      "minecraft:jump": 31,
+      "minecraft:time_since_death": 0,
+      "minecraft:sprint_one_cm": 556,
+      "minecraft:total_world_time": 2200,
+      "minecraft:fly_one_cm": 37333,
+      "minecraft:crouch_one_cm": 66,
+      "minecraft:sneak_time": 357,
+      "minecraft:deaths": 3
+    },
+    "minecraft:killed_by": {
+      "popotatipomod:popotatipo": 1
+    },
+    "minecraft:used": {
+      "minecraft:grass_block": 6,
+      "minecraft:anvil": 2,
+      "minecraft:pointed_dripstone": 4
+    }
+  },
+  "DataVersion": 4790
+}
