@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:PopratipiumIngot"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:PopratipiumIngot",
+      "CUSTOM:PopratipiumIngot",
+      "CUSTOM:PopratipiumIngot",
+      "CUSTOM:PopratipiumIngot",
+      "CUSTOM:PopratipiumIngot",
+      "CUSTOM:PopratipiumIngot",
+      "CUSTOM:PopratipiumIngot",
+      "CUSTOM:PopratipiumIngot",
+      "CUSTOM:PopratipiumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:PopratipiumBlock",
+    "name": "popratipium_ingot_to_block",
+    "namespace": "mod"
+  }
+}

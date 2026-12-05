@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "popotatipomod:blocks/antimatter_block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "popotatipomod:antimatter_block"
+        }
+      ]
+    }
+  ]
+}

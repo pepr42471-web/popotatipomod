@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:fermented_spider_eye",
+    "b": "minecraft:spider_eye"
+  },
+  "result": {
+    "id": "popotatipomod:cyanide",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "popotatipomod:genadi_gorin_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.genadi_gorin_damage.title"
+    },
+    "description": {
+      "translate": "advancements.genadi_gorin_damage.descr"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "genadi_gorin_damage_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 1200
+  },
+  "parent": "popotatipomod:my_dream"
+}

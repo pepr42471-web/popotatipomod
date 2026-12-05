@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": "CUSTOM:ThrowableWrench",
+    "showParticles": false,
+    "actionSound": "entity.egg.throw",
+    "igniteFire": false,
+    "disableGravity": false,
+    "disableDiscarding": false,
+    "power": 1.0,
+    "damage": 5.0,
+    "knockback": 1,
+    "entityModel": "Default",
+    "customModelTexture": "",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": "FlyingWrenchProjectileHitsBlock",
+    "onHitsEntity": "FlyingWrenchProjectileHitsLivingEntity"
+  }
+}

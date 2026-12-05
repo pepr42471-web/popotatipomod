@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "projectile",
+  "definition": {
+    "projectileItem": "CUSTOM:CopperBall",
+    "showParticles": false,
+    "actionSound": "entity.arrow.shoot",
+    "igniteFire": false,
+    "disableGravity": false,
+    "disableDiscarding": false,
+    "power": 1.0,
+    "damage": 2.0,
+    "knockback": 7,
+    "entityModel": "Default",
+    "customModelTexture": "",
+    "modelWidth": 0.5,
+    "modelHeight": 0.5,
+    "onHitsBlock": "CopperBallHitTrigger",
+    "onHitsEntity": "CopperBallHitTrigger"
+  }
+}

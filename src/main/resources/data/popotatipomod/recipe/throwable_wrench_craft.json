@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "popotatipomod:wrench",
+    "b": "minecraft:arrow"
+  },
+  "result": {
+    "id": "popotatipomod:throwable_wrench",
+    "count": 1
+  }
+}

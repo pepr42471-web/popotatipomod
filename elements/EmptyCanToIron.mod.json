@@ -1,0 +1,21 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smelting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:EmptyCan"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smeltingInputStack": "CUSTOM:EmptyCan",
+    "smeltingReturnStack": "Items.IRON_NUGGET",
+    "name": "empty_can_to_iron",
+    "namespace": "mod"
+  }
+}

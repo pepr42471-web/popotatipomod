@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcd",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:iron_ingot",
+    "b": "minecraft:redstone_block",
+    "c": "popotatipomod:popratipium_ingot",
+    "d": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "popotatipomod:nuke",
+    "count": 1
+  }
+}

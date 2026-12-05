@@ -1,0 +1,125 @@
+{
+  "popotatipo.say": {
+    "subtitle": "subtitles.popotatipo.say",
+    "sounds": [
+      {
+        "name": "popotatipomod:angry_2",
+        "stream": false
+      },
+      {
+        "name": "popotatipomod:hurt_1",
+        "stream": false
+      },
+      {
+        "name": "popotatipomod:ambient_1",
+        "stream": false
+      }
+    ]
+  },
+  "popotatipo.angry": {
+    "subtitle": "subtitles.popotatipo.angry",
+    "sounds": [
+      {
+        "name": "popotatipomod:angry_4",
+        "stream": false
+      },
+      {
+        "name": "popotatipomod:hurt_3",
+        "stream": false
+      }
+    ]
+  },
+  "popotatipo.death": {
+    "subtitle": "subtitles.popotatipo.death",
+    "sounds": [
+      {
+        "name": "popotatipomod:death_1",
+        "stream": false
+      }
+    ]
+  },
+  "popotatipo.hurt": {
+    "subtitle": "subtitles.popotatipo.hurt",
+    "sounds": [
+      {
+        "name": "popotatipomod:hurt_2",
+        "stream": false
+      }
+    ]
+  },
+  "popotatipo.hit": {
+    "subtitle": "subtitles.popotatipo.hit",
+    "sounds": [
+      {
+        "name": "popotatipomod:attack_impact_1",
+        "stream": false
+      }
+    ]
+  },
+  "genadigorin.angry": {
+    "subtitle": "subtitles.genadigorin.angry",
+    "sounds": [
+      {
+        "name": "popotatipomod:angrygennadigorin",
+        "stream": false
+      }
+    ]
+  },
+  "panel.sparing": {
+    "subtitle": "subtitles.panel.sparing",
+    "sounds": [
+      {
+        "name": "popotatipomod:panel-sparking",
+        "stream": false
+      }
+    ]
+  },
+  "nuclear.explosion": {
+    "subtitle": "subtitles.nuclear.explosion",
+    "sounds": [
+      {
+        "name": "popotatipomod:professionalsfx-nuclear-explosion-507442",
+        "stream": false
+      }
+    ]
+  },
+  "antimatter.activation": {
+    "subtitle": "subtitles.antimatter.activation",
+    "sounds": [
+      {
+        "name": "popotatipomod:antimatter_activate",
+        "stream": false
+      }
+    ]
+  },
+  "antimatter.action": {
+    "subtitle": "subtitles.antimatter.action",
+    "sounds": [
+      {
+        "name": "popotatipomod:antimatter_action",
+        "stream": false
+      }
+    ]
+  },
+  "misuwawa.say": {
+    "subtitle": "subtitles.misuwawa.say",
+    "sounds": [
+      {
+        "name": "popotatipomod:ej8ldhe3dlmjxvlovt5g-xtk1bf0mz4k-_online-video-cutter.com_",
+        "stream": false
+      },
+      {
+        "name": "popotatipomod:ej8ldhe3dlmjxvlovt5g-xtk1bf0mz4k-_online-video-cutter.com_-_1_",
+        "stream": false
+      }
+    ]
+  },
+  "entrace.music": {
+    "sounds": [
+      {
+        "name": "popotatipomod:nun_ambience",
+        "stream": false
+      }
+    ]
+  }
+}

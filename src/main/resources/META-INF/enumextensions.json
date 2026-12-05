@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/entity/raid/Raid$RaiderType",
+      "name": "POPOTATIPOMOD_POPOTATIPO",
+      "constructor": "(Ljava/util/function/Supplier;[I)V",
+      "parameters": {
+        "class": "net/popotatipodevs/popotatipomod/entity/PopotatipoEntity",
+        "field": "RAIDER_TYPE"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/raid/Raid$RaiderType",
+      "name": "POPOTATIPOMOD_GENADI_GORIN",
+      "constructor": "(Ljava/util/function/Supplier;[I)V",
+      "parameters": {
+        "class": "net/popotatipodevs/popotatipomod/entity/GenadiGorinEntity",
+        "field": "RAIDER_TYPE"
+      }
+    },
+    {
+      "enum": "net/minecraft/world/entity/raid/Raid$RaiderType",
+      "name": "POPOTATIPOMOD_GENADI_GORIN_SHOOTER",
+      "constructor": "(Ljava/util/function/Supplier;[I)V",
+      "parameters": {
+        "class": "net/popotatipodevs/popotatipomod/entity/GenadiGorinShooterEntity",
+        "field": "RAIDER_TYPE"
+      }
+    }
+  ]
+}

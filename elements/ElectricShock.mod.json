@@ -1,0 +1,12 @@
+{
+  "_fv": 92,
+  "_type": "damagetype",
+  "definition": {
+    "exhaustion": 0.1,
+    "scaling": "never",
+    "effects": "burning",
+    "normalDeathMessage": "%1$s got an electric shock",
+    "itemDeathMessage": "%1$s got an electric shock",
+    "playerDeathMessage": "%1$s got an electric shock"
+  }
+}

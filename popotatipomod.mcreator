@@ -1,0 +1,2095 @@
+{
+  "mod_elements": [
+    {
+      "name": "Popotatipomod",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popotatipomod",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "AllowMobCreativeAttack",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "allow_mob_creative_attack",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/mixin/AllowMobCreativeAttackMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "Popotatipo",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popotatipo",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/neoforge/biome_modifier/popotatipo_biome_modifier.json",
+          "src/main/resources/assets/popotatipomod/items/popotatipo_spawn_egg.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/PopotatipoEntity.java",
+          "src/main/resources/assets/popotatipomod/models/item/popotatipo_spawn_egg.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/client/renderer/PopotatipoRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "PopotatipoThisEntityKillsAnotherOne",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popotatipo_this_entity_kills_another_one",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/PopotatipoThisEntityKillsAnotherOneProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Prime",
+      "type": "attribute",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "prime",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "WinPopotatipo",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "win_popotatipo",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/win_popotatipo.json"
+        ]
+      }
+    },
+    {
+      "name": "Hammer",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hammer",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/models/item/hammer.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/HammerItem.java",
+          "src/main/resources/assets/popotatipomod/items/hammer.json"
+        ]
+      }
+    },
+    {
+      "name": "HammerCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hammer_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/recipes/hammer_craft.json",
+          "src/main/resources/data/popotatipomod/recipe/hammer_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "HammerPriUdariePoSushchnostiInstrumientom",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hammer_pri_udarie_po_sushchnosti_instrumientom",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/HammerPriUdariePoSushchnostiInstrumientomProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GenadiGorin",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "genadi_gorin",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/GenadiGorinEntity.java",
+          "src/main/java/net/popotatipodevs/popotatipomod/client/renderer/GenadiGorinRenderer.java",
+          "src/main/resources/assets/popotatipomod/models/item/genadi_gorin_spawn_egg.json",
+          "src/main/resources/data/popotatipomod/neoforge/biome_modifier/genadi_gorin_biome_modifier.json",
+          "src/main/resources/assets/popotatipomod/items/genadi_gorin_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "GenadiGorinPriPopadaniiVSushchnostMolnii",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "genadi_gorin_pri_popadanii_v_sushchnost_molnii",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/GenadiGorinPriPopadaniiVSushchnostMolniiProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "EmptyCan",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "empty_can",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/items/empty_can.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/EmptyCanItem.java",
+          "src/main/resources/assets/popotatipomod/models/item/empty_can.json"
+        ]
+      }
+    },
+    {
+      "name": "EpmtyCanCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "epmty_can_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/epmty_can_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/epmty_can_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "Stew",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stew",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/models/item/stew.json",
+          "src/main/resources/assets/popotatipomod/items/stew.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/StewItem.java"
+        ]
+      }
+    },
+    {
+      "name": "StewCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "stew_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/stew_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/stew_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "EmptyCanToIron",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "empty_can_to_iron",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/empty_can_to_iron.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/empty_can_to_iron.json"
+        ]
+      }
+    },
+    {
+      "name": "PopotatipoPriGibieliSushchnosti",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popotatipo_pri_gibieli_sushchnosti",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/PopotatipoPriGibieliSushchnostiProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "MyDream",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "my_dream",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/my_dream.json"
+        ]
+      }
+    },
+    {
+      "name": "HammerKazhdyiTikVInvientarie",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hammer_kazhdyi_tik_v_invientarie",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/HammerKazhdyiTikVInvientarieProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Welcome",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "welcome",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/welcome.json"
+        ]
+      }
+    },
+    {
+      "name": "WelcomeGet",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "welcome_get",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/WelcomeGetProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Entrance",
+      "type": "dimension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "entrance",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/dimension/entrance.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/world/dimension/EntranceDimension.java",
+          "src/main/resources/data/popotatipomod/dimension_type/entrance.json"
+        ]
+      }
+    },
+    {
+      "name": "PopotatipoPriNachalnomPrizyvieSushchnosti",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popotatipo_pri_nachalnom_prizyvie_sushchnosti",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/PopotatipoPriNachalnomPrizyvieSushchnostiProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "FlyingHammer",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_hammer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/FlyingHammerEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "FlyingHammerKoghdaSnariadPopadaietVBlok",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_hammer_koghda_snariad_popadaiet_v_blok",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/FlyingHammerKoghdaSnariadPopadaietVBlokProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "FlyingHammerKoghdaSnariadPopadaietVSushchnost",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_hammer_koghda_snariad_popadaiet_v_sushchnost",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/FlyingHammerKoghdaSnariadPopadaietVSushchnostProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "HammerDamage",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hammer_damage",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/damage_type/hammer_damage.json"
+        ]
+      }
+    },
+    {
+      "name": "HammerPriShchielchkiePKMPoBloku",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hammer_pri_shchielchkie_pkm_po_bloku",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/HammerPriShchielchkiePKMPoBlokuProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Suicide",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "suicide",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/damage_type/suicide.json"
+        ]
+      }
+    },
+    {
+      "name": "GenadiGorinDamage",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "genadi_gorin_damage",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/genadi_gorin_damage.json"
+        ]
+      }
+    },
+    {
+      "name": "GenadiGorinShooter",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "genadi_gorin_shooter",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/models/item/genadi_gorin_shooter_spawn_egg.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/client/renderer/GenadiGorinShooterRenderer.java",
+          "src/main/resources/data/popotatipomod/neoforge/biome_modifier/genadi_gorin_shooter_biome_modifier.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/GenadiGorinShooterEntity.java",
+          "src/main/resources/assets/popotatipomod/items/genadi_gorin_shooter_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "GenadiGorinShooterPriNachalnomPrizyvieSushchnosti",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "genadi_gorin_shooter_pri_nachalnom_prizyvie_sushchnosti",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/GenadiGorinShooterPriNachalnomPrizyvieSushchnostiProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GennadiGorinShooterAttacks",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "gennadi_gorin_shooter_attacks",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/mixin/GennadiGorinShooterAttacksMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "AllowSlimeSpectatorAttack",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "allow_slime_spectator_attack",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/mixin/AllowSlimeSpectatorAttackMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "GenadiGorinShooterPriPopadaniiVSushchnostMolnii",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "genadi_gorin_shooter_pri_popadanii_v_sushchnost_molnii",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/GenadiGorinShooterPriPopadaniiVSushchnostMolniiProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "GenadiGorinShooterPriShchielchkiePKMPoSushchnosti",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "genadi_gorin_shooter_pri_shchielchkie_pkm_po_sushchnosti",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/GenadiGorinShooterPriShchielchkiePKMPoSushchnostiProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "CyanidePoisoning",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cyanide_poisoning",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/damage_type/cyanide_poisoning.json"
+        ]
+      }
+    },
+    {
+      "name": "CyanidePriZaviershieniiIspolzovaniia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cyanide_pri_zaviershienii_ispolzovaniia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/CyanidePriZaviershieniiIspolzovaniiaProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Cyanide",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cyanide",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/items/cyanide.json",
+          "src/main/resources/assets/popotatipomod/models/item/cyanide.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/CyanideItem.java"
+        ]
+      }
+    },
+    {
+      "name": "CyanideCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cyanide_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/recipes/cyanide_craft.json",
+          "src/main/resources/data/popotatipomod/recipe/cyanide_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "EatableHammerPriZaviershieniiIspolzovaniia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eatable_hammer_pri_zaviershienii_ispolzovaniia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/EatableHammerPriZaviershieniiIspolzovaniiaProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "EatableHammer",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eatable_hammer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/item/EatableHammerItem.java",
+          "src/main/resources/assets/popotatipomod/models/item/eatable_hammer.json",
+          "src/main/resources/assets/popotatipomod/items/eatable_hammer.json"
+        ]
+      }
+    },
+    {
+      "name": "EatableHammerCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eatable_hammer_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/eatable_hammer_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/eatable_hammer_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "TrowableHamer",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "trowable_hamer",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/models/item/trowable_hamer.json",
+          "src/main/resources/assets/popotatipomod/items/trowable_hamer.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/TrowableHamerItem.java"
+        ]
+      }
+    },
+    {
+      "name": "TrowableHamerPriShchielchkiePKM",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "trowable_hamer_pri_shchielchkie_pkm",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/TrowableHamerPriShchielchkiePKMProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ElecricPanel",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "elecric_panel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/items/elecric_panel.json",
+          "src/main/resources/assets/popotatipomod/blockstates/elecric_panel.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/block/ElecricPanelBlock.java",
+          "src/main/resources/data/popotatipomod/loot_table/blocks/elecric_panel.json",
+          "src/main/resources/assets/popotatipomod/models/item/elecric_panel.json",
+          "src/main/resources/assets/popotatipomod/models/block/elecric_panel.json"
+        ]
+      }
+    },
+    {
+      "name": "SecretDeath",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "secret_death",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/damage_type/secret_death.json"
+        ]
+      }
+    },
+    {
+      "name": "WrenchLivingEntityIsHitWithTool",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wrench_living_entity_is_hit_with_tool",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/WrenchLivingEntityIsHitWithToolProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Wrench",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wrench",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/item/WrenchItem.java",
+          "src/main/resources/assets/popotatipomod/models/item/wrench.json",
+          "src/main/resources/assets/popotatipomod/items/wrench.json"
+        ]
+      }
+    },
+    {
+      "name": "GenadiGorinDrop",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "genadi_gorin_drop",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/loot_table/entities/genadi_gorin.json"
+        ]
+      }
+    },
+    {
+      "name": "WrenchCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "wrench_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/recipes/wrench_craft.json",
+          "src/main/resources/data/popotatipomod/recipe/wrench_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "PopotatipoDrop",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popotatipo_drop",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/loot_table/entities/popotatipo.json"
+        ]
+      }
+    },
+    {
+      "name": "TrowableHammerCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "trowable_hammer_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/trowable_hammer_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/trowable_hammer_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "TrowableHamerPlayerFinishesUsingItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "trowable_hamer_player_finishes_using_item",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/TrowableHamerPlayerFinishesUsingItemProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ElectricShock",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "electric_shock",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/damage_type/electric_shock.json"
+        ]
+      }
+    },
+    {
+      "name": "FlyingWrenchProjectileHitsBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_wrench_projectile_hits_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/FlyingWrenchProjectileHitsBlockProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "FlyingWrenchProjectileHitsLivingEntity",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_wrench_projectile_hits_living_entity",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/FlyingWrenchProjectileHitsLivingEntityProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "FlyingWrench",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_wrench",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/FlyingWrenchEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "ThrowableWrench",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "throwable_wrench",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/models/item/throwable_wrench.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/ThrowableWrenchItem.java",
+          "src/main/resources/assets/popotatipomod/items/throwable_wrench.json"
+        ]
+      }
+    },
+    {
+      "name": "ThrowableWrenchCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "throwable_wrench_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/throwable_wrench_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/throwable_wrench_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "MortalCreative",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "mortal_creative",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/mixin/MortalCreativeMixin.java"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/items/popratipium_ingot.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/PopratipiumIngotItem.java",
+          "src/main/resources/assets/popotatipomod/models/item/popratipium_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "NuclearTrigger",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nuclear_trigger",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/NuclearTriggerProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/items/popratipium_block.json",
+          "src/main/resources/assets/popotatipomod/blockstates/popratipium_block.json",
+          "src/main/resources/assets/popotatipomod/models/item/popratipium_block.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/block/PopratipiumBlockBlock.java",
+          "src/main/resources/data/popotatipomod/loot_table/blocks/popratipium_block.json",
+          "src/main/resources/assets/popotatipomod/models/block/popratipium_block.json"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumRuda",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_ruda",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/loot_table/blocks/popratipium_ruda.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/block/PopratipiumRudaBlock.java",
+          "src/main/resources/assets/popotatipomod/models/item/popratipium_ruda.json",
+          "src/main/resources/assets/popotatipomod/blockstates/popratipium_ruda.json",
+          "src/main/resources/assets/popotatipomod/models/block/popratipium_ruda.json",
+          "src/main/resources/assets/popotatipomod/items/popratipium_ruda.json"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumBlockEntityWalksOnTheBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_block_entity_walks_on_the_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/PopratipiumBlockEntityWalksOnTheBlockProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumRudaEntityWalksOnTheBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_ruda_entity_walks_on_the_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/PopratipiumRudaEntityWalksOnTheBlockProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumIngotToBlock",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_ingot_to_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/recipes/popratipium_ingot_to_block.json",
+          "src/main/resources/data/popotatipomod/recipe/popratipium_ingot_to_block.json"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumBlockToIngot",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_block_to_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/popratipium_block_to_ingot.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/popratipium_block_to_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumOreSpawn",
+      "type": "feature",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_ore_spawn",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/worldgen/placed_feature/popratipium_ore_spawn.json",
+          "src/main/resources/data/popotatipomod/neoforge/biome_modifier/popratipium_ore_spawn_biome_modifier.json",
+          "src/main/resources/data/popotatipomod/worldgen/feature/popratipium_ore_spawn.json"
+        ]
+      }
+    },
+    {
+      "name": "Antimatter",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "antimatter",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/item/AntimatterItem.java",
+          "src/main/resources/assets/popotatipomod/items/antimatter.json",
+          "src/main/resources/assets/popotatipomod/models/item/antimatter.json"
+        ]
+      }
+    },
+    {
+      "name": "AntimatterBlockBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "antimatter_block_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/AntimatterBlockBlockAddedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "AntimatterBlockEntityWalksOnTheBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "antimatter_block_entity_walks_on_the_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/AntimatterBlockEntityWalksOnTheBlockProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "AntimatterBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "antimatter_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/blockstates/antimatter_block.json",
+          "src/main/resources/data/popotatipomod/loot_table/blocks/antimatter_block.json",
+          "src/main/resources/assets/popotatipomod/models/block/antimatter_block.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/block/AntimatterBlockBlock.java",
+          "src/main/resources/assets/popotatipomod/items/antimatter_block.json",
+          "src/main/resources/assets/popotatipomod/models/item/antimatter_block.json"
+        ]
+      }
+    },
+    {
+      "name": "AntimatterBlockCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "antimatter_block_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/antimatter_block_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/antimatter_block_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "AntimatterCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "antimatter_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/antimatter_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/antimatter_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "Nuke",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nuke",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/item/NukeItem.java",
+          "src/main/resources/assets/popotatipomod/models/item/nuke.json",
+          "src/main/resources/assets/popotatipomod/items/nuke.json"
+        ]
+      }
+    },
+    {
+      "name": "FlyingNuke",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_nuke",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/FlyingNukeEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "NukeCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nuke_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/nuke_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/nuke_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "ThermonuclearTrigger",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "thermonuclear_trigger",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/ThermonuclearTriggerProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "TsarBomba",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tsar_bomba",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/items/tsar_bomba.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/TsarBombaItem.java",
+          "src/main/resources/assets/popotatipomod/models/item/tsar_bomba.json"
+        ]
+      }
+    },
+    {
+      "name": "FallingTsarBomba",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "falling_tsar_bomba",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/FallingTsarBombaEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "TBCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tb_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/recipes/tb_craft.json",
+          "src/main/resources/data/popotatipomod/recipe/tb_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "CopperBall",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_ball",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/item/CopperBallItem.java",
+          "src/main/resources/assets/popotatipomod/items/copper_ball.json",
+          "src/main/resources/assets/popotatipomod/models/item/copper_ball.json"
+        ]
+      }
+    },
+    {
+      "name": "CopperBallCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_ball_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/copper_ball_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/copper_ball_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "CopperBallHitTrigger",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "copper_ball_hit_trigger",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/CopperBallHitTriggerProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "FlyingCopperBall",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_copper_ball",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/FlyingCopperBallEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Misuwawa",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "misuwawa",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/MisuwawaEntity.java",
+          "src/main/resources/assets/popotatipomod/items/misuwawa_spawn_egg.json",
+          "src/main/resources/data/popotatipomod/neoforge/biome_modifier/misuwawa_biome_modifier.json",
+          "src/main/resources/assets/popotatipomod/models/item/misuwawa_spawn_egg.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/client/renderer/MisuwawaRenderer.java"
+        ]
+      }
+    },
+    {
+      "name": "Hammam",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hammam",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/worldgen/template_pool/hammam.json",
+          "src/main/resources/data/popotatipomod/worldgen/structure/hammam.json",
+          "src/main/resources/data/popotatipomod/worldgen/structure_set/hammam.json"
+        ]
+      }
+    },
+    {
+      "name": "HammamDrop",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hammam_drop",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/loot_table/chests/hammam_chest.json"
+        ]
+      }
+    },
+    {
+      "name": "EntrancePlayerEntersDimension",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "entrance_player_enters_dimension",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/EntrancePlayerEntersDimensionProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "EntracePlains",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "entrace_plains",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/worldgen/material_rule/entrace_plains_surface.json",
+          "src/main/resources/data/popotatipomod/worldgen/biome/entrace_plains.json"
+        ]
+      }
+    },
+    {
+      "name": "AntimatterBlockRedstoneOn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "antimatter_block_redstone_on",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/AntimatterBlockRedstoneOnProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "EntityAccessor",
+      "type": "mixin",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "entity_accessor",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/mixin/EntityAccessorMixin.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "popotatipo.say",
+      "files": [
+        "angry_2",
+        "hurt_1",
+        "ambient_1"
+      ],
+      "category": "neutral",
+      "subtitle": "Popotatipo Say"
+    },
+    {
+      "name": "popotatipo.angry",
+      "files": [
+        "angry_4",
+        "hurt_3"
+      ],
+      "category": "neutral",
+      "subtitle": "Popotatipo Angry"
+    },
+    {
+      "name": "popotatipo.death",
+      "files": [
+        "death_1"
+      ],
+      "category": "neutral",
+      "subtitle": "Popotatipo Died"
+    },
+    {
+      "name": "popotatipo.hurt",
+      "files": [
+        "hurt_2"
+      ],
+      "category": "neutral",
+      "subtitle": "Popotatipo hurt"
+    },
+    {
+      "name": "popotatipo.hit",
+      "files": [
+        "attack_impact_1"
+      ],
+      "category": "neutral",
+      "subtitle": "Popotatipo hit"
+    },
+    {
+      "name": "genadigorin.angry",
+      "files": [
+        "angrygennadigorin"
+      ],
+      "category": "neutral",
+      "subtitle": "Genadi Gorin Anger"
+    },
+    {
+      "name": "panel.sparing",
+      "files": [
+        "panel-sparking"
+      ],
+      "category": "neutral",
+      "subtitle": "Panel sparking"
+    },
+    {
+      "name": "nuclear.explosion",
+      "files": [
+        "professionalsfx-nuclear-explosion-507442"
+      ],
+      "category": "neutral",
+      "subtitle": "loud nuclear explosion"
+    },
+    {
+      "name": "antimatter.activation",
+      "files": [
+        "antimatter_activate"
+      ],
+      "category": "neutral",
+      "subtitle": "Activating antimatter"
+    },
+    {
+      "name": "antimatter.action",
+      "files": [
+        "antimatter_action"
+      ],
+      "category": "neutral",
+      "subtitle": "antimatter actioning"
+    },
+    {
+      "name": "misuwawa.say",
+      "files": [
+        "ej8ldhe3dlmjxvlovt5g-xtk1bf0mz4k-_online-video-cutter.com_",
+        "ej8ldhe3dlmjxvlovt5g-xtk1bf0mz4k-_online-video-cutter.com_-_1_"
+      ],
+      "category": "neutral",
+      "subtitle": "misuwawa is saying"
+    },
+    {
+      "name": "entrace.music",
+      "files": [
+        "nun_ambience"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    }
+  ],
+  "tag_elements": {
+    "DAMAGE_TYPES:minecraft:bypasses_invulnerability": [
+      "SONIC_BOOM",
+      "EXPLOSION",
+      "LAVA",
+      "ANVIL",
+      "IN_FIRE",
+      "ON_FIRE",
+      "MOB_ATTACK",
+      "WITHER_SKULL",
+      "PLAYER_EXPLOSION",
+      "PLAYER_ATTACK",
+      "BAD_RESPAWN_POINT",
+      "TRIDENT",
+      "MOB_PROJECTILE",
+      "WIND_CHARGE",
+      "OUTSIDE_BORDER",
+      "ENDER_PEARL",
+      "GENERIC",
+      "LIGHTNING_BOLT",
+      "FALLING_BLOCK",
+      "FALL",
+      "THROWN",
+      "THORNS",
+      "MAGIC",
+      "WITHER",
+      "SPEAR",
+      "SWEET_BERRY_BUSH",
+      "DROWN",
+      "ARROW",
+      "STING",
+      "STARVE",
+      "UNATTRIBUTED_FIREBALL",
+      "DRYOUT",
+      "FALLING_STALACTITE",
+      "FIREBALL",
+      "FIREWORKS",
+      "DRAGON_BREATH",
+      "CAMPFIRE",
+      "INDIRECT_MAGIC",
+      "STALAGMITE",
+      "SPIT",
+      "MOB_ATTACK_NO_AGGRO",
+      "MACE_SMASH",
+      "HOT_FLOOR",
+      "CUSTOM:HammerDamage",
+      "CUSTOM:Suicide",
+      "CUSTOM:CyanidePoisoning",
+      "CUSTOM:SecretDeath",
+      "CUSTOM:ElectricShock"
+    ],
+    "DAMAGE_TYPES:minecraft:bypasses_resistance": [
+      "CUSTOM:CyanidePoisoning",
+      "CUSTOM:Suicide",
+      "CUSTOM:ElectricShock"
+    ],
+    "DAMAGE_TYPES:minecraft:no_knockback": [
+      "CUSTOM:CyanidePoisoning",
+      "CUSTOM:SecretDeath",
+      "CUSTOM:ElectricShock"
+    ],
+    "DAMAGE_TYPES:minecraft:bypasses_cooldown": [
+      "CUSTOM:SecretDeath"
+    ],
+    "ITEMS:popotatipomod:popratipium_pickaxe_repair_items": [],
+    "ITEMS:popotatipomod:popratipium_axe_repair_items": [],
+    "ITEMS:popotatipomod:popratipium_sword_repair_items": [],
+    "ITEMS:popotatipomod:popratipium_shovel_repair_items": [],
+    "ITEMS:popotatipomod:popratipium_hoe_repair_items": [],
+    "ITEMS:popotatipomod:popratipium_armor_repair_items": [],
+    "ITEMS:popotatipomod:wrench_repair_items": [
+      "~Wrench@Items.IRON_INGOT"
+    ],
+    "ITEMS:popotatipomod:hammer_repair_items": [
+      "~Hammer@Items.IRON_INGOT"
+    ],
+    "DAMAGE_TYPES:minecraft:always_hurts_ender_dragons": [
+      "CUSTOM:ElectricShock",
+      "CUSTOM:HammerDamage",
+      "CUSTOM:SecretDeath"
+    ],
+    "ENTITIES:minecraft:raiders": [
+      "~GenadiGorinShooter@CUSTOM:GenadiGorinShooter",
+      "~GenadiGorin@CUSTOM:GenadiGorin",
+      "~Popotatipo@CUSTOM:Popotatipo"
+    ],
+    "ENTITIES:minecraft:undead": [
+      "~Popotatipo@CUSTOM:Popotatipo"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~Wrench@CUSTOM:Wrench",
+      "~Hammer@CUSTOM:Hammer"
+    ],
+    "ENTITIES:minecraft:illager": [
+      "~GenadiGorinShooter@CUSTOM:GenadiGorinShooter",
+      "~GenadiGorin@CUSTOM:GenadiGorin"
+    ],
+    "ITEMS:minecraft:meat": [
+      "~Stew@CUSTOM:Stew"
+    ],
+    "BLOCKS:minecraft:washed_away_by_fluids": [
+      "~ElecricPanel@CUSTOM:ElecricPanel"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~AntimatterBlock@CUSTOM:AntimatterBlock",
+      "~PopratipiumRuda@CUSTOM:PopratipiumRuda",
+      "~PopratipiumBlock@CUSTOM:PopratipiumBlock"
+    ],
+    "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~AntimatterBlock@CUSTOM:AntimatterBlock",
+      "~PopratipiumRuda@CUSTOM:PopratipiumRuda",
+      "~PopratipiumBlock@CUSTOM:PopratipiumBlock"
+    ],
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~AntimatterBlock@CUSTOM:AntimatterBlock"
+    ]
+  },
+  "tab_element_order": {
+    "CUSTOM:Popotatipomod": [
+      "Popotatipo",
+      "GenadiGorinShooter",
+      "GenadiGorin",
+      "Misuwawa",
+      "EmptyCan",
+      "Stew",
+      "Cyanide",
+      "Hammer",
+      "EatableHammer",
+      "TrowableHamer",
+      "Wrench",
+      "ThrowableWrench",
+      "Antimatter",
+      "Nuke",
+      "TsarBomba",
+      "ElecricPanel"
+    ]
+  },
+  "language_map": {
+    "en_us": {
+      "item_group.popotatipomod.popotatipomod": "Popotatipo mod",
+      "subtitles.popotatipo.say": "Popotatipo Say",
+      "subtitles.popotatipo.angry": "Popotatipo Angry",
+      "subtitles.popotatipo.death": "Popotatipo Died",
+      "subtitles.popotatipo.hurt": "Popotatipo hurt",
+      "subtitles.popotatipo.hit": "Popotatipo hit",
+      "item.popotatipomod.popotatipo_spawn_egg": "Popotatipo Spawn Egg",
+      "entity.popotatipomod.popotatipo": "Popotatipo",
+      "attribute.popotatipomod.prime": "Prime",
+      "advancements.win_popotatipo.descr": "You killed a bum",
+      "advancements.win_popotatipo.title": "Win Popotatipo",
+      "item.popotatipomod.hammer": "Hammer",
+      "item.popotatipomod.genadi_gorin_spawn_egg": "Genadi Gorin Spawn Egg",
+      "entity.popotatipomod.genadi_gorin": "Genadi Gorin",
+      "item.popotatipomod.empty_can": "Empty Can",
+      "subtitles.genadigorin.angry": "Genadi Gorin Anger",
+      "item.popotatipomod.stew": "Stew",
+      "advancements.my_dream.descr": "Get a hammer",
+      "advancements.my_dream.title": "My dream!",
+      "advancements.welcome.title": "Popotatipo mod",
+      "advancements.welcome.descr": "Welcome to popotatipo mod!",
+      "death.attack.hammer_damage": "%1$s crushed with a hammer",
+      "death.attack.hammer_damage.item": "%1$s crushed with a hammer by %2$s using %3$s",
+      "death.attack.hammer_damage.player": "%1$s crushed with a hammer whilst trying to escape %2$s",
+      "death.attack.suicide.item": "%1$s commited a suicide",
+      "death.attack.suicide": "%1$s commited a suicide",
+      "death.attack.suicide.player": "%1$s commited a suicide",
+      "advancements.genadi_gorin_damage.descr": "Use a hammer",
+      "advancements.genadi_gorin_damage.title": "I\u0027m a Genadi Gorin",
+      "entity.popotatipomod.genadi_gorin_shooter": "Genadi Gorin Shooter",
+      "item.popotatipomod.genadi_gorin_shooter_spawn_egg": "Genadi Gorin Shooter Spawn Egg",
+      "death.attack.cyanide_poisoning": "%1$s died because eating a cyanide",
+      "death.attack.cyanide_poisoning.item": "%1$s died because eating a cyanide",
+      "death.attack.cyanide_poisoning.player": "%1$s died because eating a cyanide",
+      "item.popotatipomod.cyanide": "Cyanide",
+      "item.popotatipomod.eatable_hammer": "Eatable Hammer",
+      "item.popotatipomod.trowable_hamer": "Trowable Hamer",
+      "item.popotatipomod.elecric_panel": "Elecric Panel",
+      "subtitles.panel.sparing": "Panel sparking",
+      "death.attack.secret_death.player": "I don\u0027t know how you\u0027re died, %1$s",
+      "death.attack.secret_death": "I don\u0027t know how you\u0027re died, %1$s",
+      "death.attack.secret_death.item": "I don\u0027t know how you\u0027re died, %1$s",
+      "item.popotatipomod.wrench": "Wrench",
+      "death.attack.electric_shock": "%1$s got an electric shock",
+      "death.attack.electric_shock.player": "%1$s got an electric shock",
+      "death.attack.electric_shock.item": "%1$s got an electric shock",
+      "item.popotatipomod.throwable_wrench": "Throwable Wrench",
+      "item.popotatipomod.popratipium_ingot": "Popratipium Ingot",
+      "item.popotatipomod.popratipium_block": "Popratipium Block",
+      "item.popotatipomod.popratipium_ruda": "Popratipium Ruda",
+      "subtitles.nuclear.explosion": "loud nuclear explosion",
+      "item.popotatipomod.antimatter": "Antimatter",
+      "subtitles.antimatter.activation": "Activating antimatter",
+      "subtitles.antimatter.action": "antimatter actioning",
+      "item.popotatipomod.antimatter_block": "Antimatter Block",
+      "item.popotatipomod.nuke": "Nuke",
+      "item.popotatipomod.tsar_bomba": "Tsar Bomba",
+      "item.popotatipomod.copper_ball": "Copper Ball",
+      "subtitles.misuwawa.say": "misuwawa is saying",
+      "item.popotatipomod.misuwawa_spawn_egg": "Misuwawa Spawn Egg",
+      "entity.popotatipomod.misuwawa": "Misuwawa",
+      "subtitles.entrace.ambient": "",
+      "biome.popotatipomod.entrace_plains": "Entrace Plains",
+      "subtitles.entrace.whistle": "",
+      "subtitles.entrace.music": ""
+    },
+    "ru_ru": {
+      "item_group.popotatipomod.popotatipomod": "Мод Попотатипо",
+      "subtitles.popotatipo.say": "Попопатипо говорит",
+      "subtitles.popotatipo.angry": "Попотатипо злой",
+      "subtitles.popotatipo.death": "Попотатипо умер",
+      "subtitles.popotatipo.hurt": "Попотатипо ранен",
+      "subtitles.popotatipo.hit": "Попотатипо кого-то уебал",
+      "item.popotatipomod.popotatipo_spawn_egg": "Призвать попотатипо",
+      "entity.popotatipomod.popotatipo": "Попотатипо",
+      "attribute.popotatipomod.prime": "Prime",
+      "advancements.win_popotatipo.descr": "Ты убил бомжа",
+      "advancements.win_popotatipo.title": "Победить попотатипо",
+      "item.popotatipomod.hammer": "Молот",
+      "item.popotatipomod.genadi_gorin_spawn_egg": "Яйцо призыва Геннадия Горина",
+      "entity.popotatipomod.genadi_gorin": "Геннадий Горин",
+      "item.popotatipomod.empty_can": "Пустая Консерва",
+      "subtitles.genadigorin.angry": "Геннадий Горин злиться",
+      "item.popotatipomod.stew": "Тушёнка",
+      "advancements.my_dream.descr": "Получить молот",
+      "advancements.my_dream.title": "Моя мечта!",
+      "advancements.welcome.title": "Мод попотатипо",
+      "advancements.welcome.descr": "Добро пожаловать в мод попотатипо!",
+      "death.attack.hammer_damage": "%1$s раздавлен молотком",
+      "death.attack.hammer_damage.item": "%1$s размозжён молотком, которым воспользовался %2$s, применив %3$s",
+      "death.attack.hammer_damage.player": "%1$s раздавлен молотком при попытке съебаться от %2$s",
+      "death.attack.suicide.item": "%1$s ебанулся и начал себя пиздить себя молотком по голове как Геннадий Горин",
+      "death.attack.suicide": "%1$s ебанулся и начал себя пиздить себя молотком по голове как Геннадий Горин",
+      "death.attack.suicide.player": "%1$s ебанулся и начал себя пиздить себя молотком по голове как Геннадий Горин",
+      "advancements.genadi_gorin_damage.descr": "Ударить себя молотком",
+      "advancements.genadi_gorin_damage.title": "Я - Геннадий Горин",
+      "entity.popotatipomod.genadi_gorin_shooter": "Стреляющий Геннадий Горин",
+      "item.popotatipomod.genadi_gorin_shooter_spawn_egg": "Яйцо призыва стрелка Горина",
+      "death.attack.cyanide_poisoning": "%1$s сдох от поедания цианида",
+      "death.attack.cyanide_poisoning.item": "%1$s сдох от поедания цианида",
+      "death.attack.cyanide_poisoning.player": "%1$s сдох от поедания цианида",
+      "item.popotatipomod.cyanide": "Цианид",
+      "item.popotatipomod.eatable_hammer": "Сьедобный молоток",
+      "item.popotatipomod.trowable_hamer": "Кидаемый молоток",
+      "item.popotatipomod.elecric_panel": "Щиток",
+      "subtitles.panel.sparing": "Щиток искрит",
+      "death.attack.secret_death.player": "Я не знаю как ты вообще умер, %1$s",
+      "death.attack.secret_death": "Я не знаю как ты вообще умер, %1$s",
+      "death.attack.secret_death.item": "Я не знаю как ты вообще умер, %1$s",
+      "item.popotatipomod.wrench": "Гаечный ключ",
+      "death.attack.electric_shock": "%1$s получил удар электрическим током",
+      "death.attack.electric_shock.player": "%1$s получил удар электрическим током",
+      "death.attack.electric_shock.item": "%1$s получил удар электрическим током",
+      "item.popotatipomod.throwable_wrench": "Кидаемый гаечный ключ",
+      "item.popotatipomod.popratipium_ingot": "Попратипиумый слиток",
+      "item.popotatipomod.wrenchorepo": "Гаечный ключ",
+      "item.popotatipomod.popratipium_block": "Попратипевый блок",
+      "item.popotatipomod.popratipium_ruda": "Попратипевая руда",
+      "subtitles.nuclear.explosion": "Ядерный взрыв",
+      "item.popotatipomod.antimatter": "Антиматерия",
+      "subtitles.antimatter.activation": "Активация антиматерии",
+      "subtitles.antimatter.action": "Действие антиматерии",
+      "item.popotatipomod.antimatter_block": "Блок антиматерии",
+      "item.popotatipomod.nuke": "Ядерка",
+      "item.popotatipomod.tsar_bomba": "Царь бомба",
+      "item.popotatipomod.copper_ball": "Медный шар",
+      "subtitles.misuwawa.say": "Мисювава говорит",
+      "item.popotatipomod.misuwawa_spawn_egg": "Яйцо призыва мисювавы",
+      "entity.popotatipomod.misuwawa": "Мисювава",
+      "subtitles.entrace.ambient": "",
+      "biome.popotatipomod.entrace_plains": "Entrace Plains",
+      "subtitles.entrace.whistle": "",
+      "subtitles.entrace.music": ""
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModAttributes.java",
+      "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModBiomes.java",
+      "src/main/java/net/popotatipodevs/popotatipomod/mixin/NoiseGeneratorSettingsMixin.java",
+      "src/main/java/net/popotatipodevs/popotatipomod/mixin/BiomeSourcePresetMixin.java",
+      "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModEntityRenderers.java",
+      "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModEntities.java",
+      "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModItems.java",
+      "src/main/resources/META-INF/enumextensions.json",
+      "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModBlocks.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/resources/popotatipomod.mixins.json",
+      "src/main/java/net/popotatipodevs/popotatipomod/PopotatipomodMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModSounds.java",
+      "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModTabs.java",
+      "src/main/resources/assets/popotatipomod/sounds.json",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "popotatipomod",
+    "modName": "popotatipo-mod",
+    "version": "1.0.6 beta",
+    "description": "Мод на попотатипо добавляющая не только его",
+    "author": "rebliW",
+    "websiteURL": "https://t.me/ecrode9295",
+    "license": "WTFPL",
+    "serverSideOnly": false,
+    "modPicture": "pack",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-26.3",
+    "credits": "тг разраба https://t.me/ecrode9295",
+    "modElementsPackage": "net.popotatipodevs.popotatipomod"
+  },
+  "mcreatorVersion": 202600349611
+}

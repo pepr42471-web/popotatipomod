@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "c"
+  ],
+  "key": {
+    "a": "minecraft:rotten_flesh",
+    "b": "minecraft:cooked_porkchop",
+    "c": "popotatipomod:empty_can"
+  },
+  "result": {
+    "id": "popotatipomod:stew",
+    "count": 1
+  }
+}

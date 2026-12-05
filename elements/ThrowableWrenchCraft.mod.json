@@ -1,0 +1,31 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:Wrench"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:Wrench",
+      "",
+      "",
+      "Items.ARROW",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:ThrowableWrench",
+    "name": "throwable_wrench_craft",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "popotatipomod:hammam",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 5,
+    "separation": 2,
+    "salt": 1503591190
+  }
+}

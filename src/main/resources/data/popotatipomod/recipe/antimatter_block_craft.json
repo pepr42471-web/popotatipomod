@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "popotatipomod:antimatter"
+  },
+  "result": {
+    "id": "popotatipomod:antimatter_block",
+    "count": 1
+  }
+}

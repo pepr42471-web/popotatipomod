@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "popotatipomod:blocks/popratipium_ruda",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "popotatipomod:popratipium_ingot"
+        }
+      ]
+    }
+  ]
+}

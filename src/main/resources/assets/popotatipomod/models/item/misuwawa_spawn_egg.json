@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "popotatipomod:item/misuwawa_spawn_egg_generated"
+  }
+}

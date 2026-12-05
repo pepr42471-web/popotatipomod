@@ -1,0 +1,33 @@
+{
+  "_fv": 92,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      "CUSTOM:EmptyCan",
+      "Items.COOKED_PORKCHOP",
+      "Items.ROTTEN_FLESH"
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "Items.ROTTEN_FLESH",
+      "",
+      "",
+      "Items.COOKED_PORKCHOP",
+      "",
+      "",
+      "CUSTOM:EmptyCan",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:Stew",
+    "name": "stew_craft",
+    "namespace": "mod"
+  }
+}

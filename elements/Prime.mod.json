@@ -1,0 +1,16 @@
+{
+  "_fv": 92,
+  "_type": "attribute",
+  "definition": {
+    "name": "Prime",
+    "minValue": 0.0,
+    "maxValue": 1.0,
+    "defaultValue": 0.0,
+    "sentiment": "POSITIVE",
+    "addToAllEntities": false,
+    "addToPlayers": false,
+    "entities": [
+      "CUSTOM:Popotatipo"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aaa",
+    " a "
+  ],
+  "key": {
+    "a": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "popotatipomod:copper_ball",
+    "count": 4
+  }
+}

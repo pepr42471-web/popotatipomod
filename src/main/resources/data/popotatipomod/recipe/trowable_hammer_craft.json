@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b"
+  ],
+  "key": {
+    "a": "popotatipomod:hammer",
+    "b": "minecraft:arrow"
+  },
+  "result": {
+    "id": "popotatipomod:trowable_hamer",
+    "count": 1
+  }
+}

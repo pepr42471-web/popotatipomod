@@ -1,0 +1,8 @@
+{
+  "parent": "popotatipomod:custom/electricalpanel",
+  "textures": {
+    "all": "popotatipomod:block/panel",
+    "particle": "popotatipomod:block/panel",
+    "missing": "popotatipomod:block/panel"
+  }
+}

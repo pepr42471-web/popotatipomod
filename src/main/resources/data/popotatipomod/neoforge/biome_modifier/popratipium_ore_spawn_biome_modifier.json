@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:any"
+  },
+  "features": "popotatipomod:popratipium_ore_spawn",
+  "step": "underground_ores"
+}

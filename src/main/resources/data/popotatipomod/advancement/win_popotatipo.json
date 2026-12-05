@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "popotatipomod:hammer"
+    },
+    "title": {
+      "translate": "advancements.win_popotatipo.title"
+    },
+    "description": {
+      "translate": "advancements.win_popotatipo.descr"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "win_popotatipo_0": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "rewards": {
+    "experience": 20
+  },
+  "parent": "popotatipomod:my_dream"
+}
