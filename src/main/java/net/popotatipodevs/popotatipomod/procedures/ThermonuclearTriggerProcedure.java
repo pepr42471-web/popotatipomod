@@ -3,8 +3,6 @@ package net.popotatipodevs.popotatipomod.procedures;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.Vec2;
 import net.minecraft.world.phys.AABB;
-import net.minecraft.world.level.block.state.properties.Property;
-import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
@@ -56,19 +54,51 @@ public class ThermonuclearTriggerProcedure {
 				}
 			}
 		}
-		{
-			BlockPos _bp = BlockPos.containing(x, y, z);
-			BlockState _bs = Blocks.AIR.defaultBlockState();
-			BlockState _bso = world.getBlockState(_bp);
-			for (Property<?> _propertyOld : _bso.getProperties()) {
-				Property _propertyNew = _bs.getBlock().getStateDefinition().getProperty(_propertyOld.getName());
-				if (_propertyNew != null && _bs.getValue(_propertyNew) != null)
-					try {
-						_bs = _bs.setValue(_propertyNew, _bso.getValue(_propertyOld));
-					} catch (Exception e) {
+		double radius = 50;
+		int r = (int) radius;
+		// 1. Мгновенное удаление блоков в форме сферы без партиклов и анимации
+		for (int sx = -r; sx <= r; sx++) {
+			for (int sy = -r; sy <= r; sy++) {
+				for (int sz = -r; sz <= r; sz++) {
+					if (sx * sx + sy * sy + sz * sz <= radius * radius) {
+						BlockPos pos = BlockPos.containing(x + sx, y + sy, z + sz);
+						if (!world.getBlockState(pos).is(Blocks.BEDROCK) && !world.isEmptyBlock(pos)) {
+							world.setBlock(pos, Blocks.AIR.defaultBlockState(), 2);
+						}
 					}
+				}
 			}
-			world.setBlock(_bp, _bs, 3);
+		}
+		// 2. Спавн огня на поверхности внутри кратера (на границе сферы)
+		for (int sx = -r; sx <= r; sx++) {
+			for (int sy = -r; sy <= r; sy++) {
+				for (int sz = -r; sz <= r; sz++) {
+					double distSq = sx * sx + sy * sy + sz * sz;
+					// Проверяем только тонкий внутренний край сферы (от r-1.5 до r)
+					if (distSq <= radius * radius && distSq >= (radius - 1.5) * (radius - 1.5)) {
+						BlockPos pos = BlockPos.containing(x + sx, y + sy, z + sz);
+						// Ставим огонь с шансом 25%, если блок пуст, а снизу есть опора
+						if (world.isEmptyBlock(pos) && !world.isEmptyBlock(pos.below()) && Math.random() < 0.25) {
+							world.setBlock(pos, Blocks.FIRE.defaultBlockState(), 2);
+						}
+					}
+				}
+			}
+		}
+		// 3. Нанесение урона, поджог и отбрасывание сущностей (без партиклов взрыва)
+		Vec3 center = new Vec3(x, y, z);
+		AABB area = new AABB(center, center).inflate(radius);
+		for (Entity target : world.getEntitiesOfClass(Entity.class, area)) {
+			double dist = Math.sqrt(target.distanceToSqr(center));
+			if (dist <= radius) {
+				float damage = (float) ((1.0 - (dist / radius)) * 40.0);
+				if (damage > 0 && world instanceof Level _lvl) {
+					target.hurt(_lvl.damageSources().explosion(null, null), damage);
+					target.igniteForSeconds(5); // Поджигает мобов/игроков на 5 секунд
+				}
+				Vec3 push = target.position().subtract(center).normalize().scale((1.0 - (dist / radius)) * 2.5);
+				target.setDeltaMovement(target.getDeltaMovement().add(push));
+			}
 		}
 		if (world instanceof Level _level) {
 			if (!_level.isClientSide()) {
@@ -83,14 +113,6 @@ public class ThermonuclearTriggerProcedure {
 				entityToSpawn.setDeltaMovement(0, 0, 0);
 			}
 		}
-		if (world instanceof Level _level && !_level.isClientSide())
-			_level.explode(null, x, y, z, 35, Level.ExplosionInteraction.TNT);
-		if (world instanceof Level _level && !_level.isClientSide())
-			_level.explode(null, x, y, z, 35, Level.ExplosionInteraction.TNT);
-		if (world instanceof Level _level && !_level.isClientSide())
-			_level.explode(null, x, y, z, 35, Level.ExplosionInteraction.TNT);
-		if (world instanceof Level _level && !_level.isClientSide())
-			_level.explode(null, x, y, z, 35, Level.ExplosionInteraction.TNT);
 		if (world instanceof ServerLevel _level)
 			_level.getServer().getCommands().performPrefixedCommand(new CommandSourceStack(CommandSource.NULL, new Vec3(x, y, z), Vec2.ZERO, _level, LevelBasedPermissionSet.OWNER, Component.literal(""), _level.getServer()).withSuppressedOutput(),
 					"particle minecraft:campfire_cosy_smoke ~ ~12 ~ 1.5 10 1.5 0.01 400 force");
