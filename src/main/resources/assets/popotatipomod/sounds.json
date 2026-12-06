@@ -121,5 +121,49 @@
         "stream": false
       }
     ]
+  },
+  "genadigorin.hurt": {
+    "subtitle": "subtitles.genadigorin.hurt",
+    "sounds": [
+      {
+        "name": "popotatipomod:gennadigorindamage1",
+        "stream": false
+      },
+      {
+        "name": "popotatipomod:gennadigorindamage2",
+        "stream": false
+      }
+    ]
+  },
+  "genadigorin.laugh": {
+    "subtitle": "subtitles.genadigorin.laugh",
+    "sounds": [
+      {
+        "name": "popotatipomod:gennadigorilaugh2",
+        "stream": false
+      },
+      {
+        "name": "popotatipomod:gennadigorinlaugh1",
+        "stream": false
+      }
+    ]
+  },
+  "genadigorin.death": {
+    "subtitle": "subtitles.genadigorin.death",
+    "sounds": [
+      {
+        "name": "popotatipomod:gennadigorindeath",
+        "stream": false
+      }
+    ]
+  },
+  "popotatipo.laugh": {
+    "subtitle": "subtitles.popotatipo.laugh",
+    "sounds": [
+      {
+        "name": "popotatipomod:popotatipolaugh",
+        "stream": false
+      }
+    ]
   }
 }

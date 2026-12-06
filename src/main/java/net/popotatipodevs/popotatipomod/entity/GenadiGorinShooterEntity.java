@@ -35,7 +35,6 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.Difficulty;
 import net.minecraft.util.Mth;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.ServerLevel;
@@ -94,17 +93,17 @@ public class GenadiGorinShooterEntity extends Raider implements RangedAttackMob 
 
 	@Override
 	public SoundEvent getHurtSound(DamageSource ds) {
-		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.generic.hurt"));
+		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("popotatipomod:genadigorin.hurt"));
 	}
 
 	@Override
 	public SoundEvent getDeathSound() {
-		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("entity.generic.death"));
+		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("popotatipomod:genadigorin.death"));
 	}
 
 	@Override
 	public SoundEvent getCelebrateSound() {
-		return SoundEvents.EMPTY;
+		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("popotatipomod:genadigorin.laugh"));
 	}
 
 	@Override

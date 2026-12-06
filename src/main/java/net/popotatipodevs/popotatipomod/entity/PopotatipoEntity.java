@@ -33,7 +33,6 @@ import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.Difficulty;
 import net.minecraft.util.Mth;
-import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.level.ServerLevel;
@@ -98,7 +97,7 @@ public class PopotatipoEntity extends Raider {
 
 	@Override
 	public SoundEvent getCelebrateSound() {
-		return SoundEvents.EMPTY;
+		return BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("popotatipomod:popotatipo.laugh"));
 	}
 
 	@Override

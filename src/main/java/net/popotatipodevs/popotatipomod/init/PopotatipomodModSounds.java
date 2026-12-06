@@ -26,4 +26,8 @@ public class PopotatipomodModSounds {
 	public static final DeferredHolder<SoundEvent, SoundEvent> ANTIMATTER_ACTION = REGISTRY.register("antimatter.action", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("popotatipomod", "antimatter.action")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> MISUWAWA_SAY = REGISTRY.register("misuwawa.say", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("popotatipomod", "misuwawa.say")));
 	public static final DeferredHolder<SoundEvent, SoundEvent> ENTRACE_MUSIC = REGISTRY.register("entrace.music", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("popotatipomod", "entrace.music")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> GENADIGORIN_HURT = REGISTRY.register("genadigorin.hurt", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("popotatipomod", "genadigorin.hurt")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> GENADIGORIN_LAUGH = REGISTRY.register("genadigorin.laugh", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("popotatipomod", "genadigorin.laugh")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> GENADIGORIN_DEATH = REGISTRY.register("genadigorin.death", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("popotatipomod", "genadigorin.death")));
+	public static final DeferredHolder<SoundEvent, SoundEvent> POPOTATIPO_LAUGH = REGISTRY.register("popotatipo.laugh", () -> SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("popotatipomod", "popotatipo.laugh")));
 }

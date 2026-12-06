@@ -1772,6 +1772,40 @@
       ],
       "category": "neutral",
       "subtitle": ""
+    },
+    {
+      "name": "genadigorin.hurt",
+      "files": [
+        "gennadigorindamage1",
+        "gennadigorindamage2"
+      ],
+      "category": "neutral",
+      "subtitle": "Genadi Gorin hurt"
+    },
+    {
+      "name": "genadigorin.laugh",
+      "files": [
+        "gennadigorilaugh2",
+        "gennadigorinlaugh1"
+      ],
+      "category": "neutral",
+      "subtitle": "Genadi Gorin laughing"
+    },
+    {
+      "name": "genadigorin.death",
+      "files": [
+        "gennadigorindeath"
+      ],
+      "category": "neutral",
+      "subtitle": "Genadi Gorin Death"
+    },
+    {
+      "name": "popotatipo.laugh",
+      "files": [
+        "popotatipolaugh"
+      ],
+      "category": "neutral",
+      "subtitle": "Popotatipo laughing"
     }
   ],
   "tag_elements": {
@@ -1860,9 +1894,6 @@
       "~GenadiGorin@CUSTOM:GenadiGorin",
       "~Popotatipo@CUSTOM:Popotatipo"
     ],
-    "ENTITIES:minecraft:undead": [
-      "~Popotatipo@CUSTOM:Popotatipo"
-    ],
     "ITEMS:minecraft:swords": [
       "~Wrench@CUSTOM:Wrench",
       "~Hammer@CUSTOM:Hammer"
@@ -1889,6 +1920,9 @@
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
       "~AntimatterBlock@CUSTOM:AntimatterBlock"
+    ],
+    "ENTITIES:minecraft:undead": [
+      "~Popotatipo@CUSTOM:Popotatipo"
     ]
   },
   "tab_element_order": {
@@ -1977,7 +2011,14 @@
       "subtitles.entrace.ambient": "",
       "biome.popotatipomod.entrace_plains": "Entrace Plains",
       "subtitles.entrace.whistle": "",
-      "subtitles.entrace.music": ""
+      "subtitles.entrace.music": "",
+      "subtitles.gennadigorin.damage": "Gennadi Gorin damaged",
+      "subtitles.gennadigorin.death": "Gennadi Gorin died",
+      "subtitles.gennadigorin.laugh": "Gennadi Gorin Laughing",
+      "subtitles.popotatipo.laugh": "Popotatipo laughing",
+      "subtitles.genadigorin.hurt": "Genadi Gorin hurt",
+      "subtitles.genadigorin.laugh": "Genadi Gorin laughing",
+      "subtitles.genadigorin.death": "Genadi Gorin Death"
     },
     "ru_ru": {
       "item_group.popotatipomod.popotatipomod": "Мод Попотатипо",
@@ -2045,7 +2086,14 @@
       "subtitles.entrace.ambient": "",
       "biome.popotatipomod.entrace_plains": "Entrace Plains",
       "subtitles.entrace.whistle": "",
-      "subtitles.entrace.music": ""
+      "subtitles.entrace.music": "",
+      "subtitles.gennadigorin.damage": "Геннадий Горин ранен",
+      "subtitles.gennadigorin.death": "Геннадий Горин умер",
+      "subtitles.gennadigorin.laugh": "Геннадий Горин смеется",
+      "subtitles.popotatipo.laugh": "Попотатипо смеется",
+      "subtitles.genadigorin.hurt": "Геннадий Горин ранен",
+      "subtitles.genadigorin.laugh": "Геннадий Горин умер",
+      "subtitles.genadigorin.death": "Геннадий Горин смеется"
     }
   },
   "metadata": {
@@ -2076,7 +2124,7 @@
   "workspaceSettings": {
     "modid": "popotatipomod",
     "modName": "popotatipo-mod",
-    "version": "1.0.63 beta",
+    "version": "1.0.64 beta",
     "description": "Мод на попотатипо добавляющая не только его",
     "author": "rebliW",
     "websiteURL": "https://t.me/ecrode9295",

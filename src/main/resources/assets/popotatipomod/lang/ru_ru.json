@@ -64,5 +64,12 @@
   "subtitles.entrace.ambient": "",
   "biome.popotatipomod.entrace_plains": "Entrace Plains",
   "subtitles.entrace.whistle": "",
-  "subtitles.entrace.music": ""
+  "subtitles.entrace.music": "",
+  "subtitles.gennadigorin.damage": "Геннадий Горин ранен",
+  "subtitles.gennadigorin.death": "Геннадий Горин умер",
+  "subtitles.gennadigorin.laugh": "Геннадий Горин смеется",
+  "subtitles.popotatipo.laugh": "Попотатипо смеется",
+  "subtitles.genadigorin.hurt": "Геннадий Горин ранен",
+  "subtitles.genadigorin.laugh": "Геннадий Горин умер",
+  "subtitles.genadigorin.death": "Геннадий Горин смеется"
 }

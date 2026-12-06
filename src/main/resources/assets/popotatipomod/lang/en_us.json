@@ -63,5 +63,12 @@
   "subtitles.entrace.ambient": "",
   "biome.popotatipomod.entrace_plains": "Entrace Plains",
   "subtitles.entrace.whistle": "",
-  "subtitles.entrace.music": ""
+  "subtitles.entrace.music": "",
+  "subtitles.gennadigorin.damage": "Gennadi Gorin damaged",
+  "subtitles.gennadigorin.death": "Gennadi Gorin died",
+  "subtitles.gennadigorin.laugh": "Gennadi Gorin Laughing",
+  "subtitles.popotatipo.laugh": "Popotatipo laughing",
+  "subtitles.genadigorin.hurt": "Genadi Gorin hurt",
+  "subtitles.genadigorin.laugh": "Genadi Gorin laughing",
+  "subtitles.genadigorin.death": "Genadi Gorin Death"
 }

@@ -93,7 +93,7 @@
     "hurtSound": "CUSTOM:popotatipo.hurt",
     "deathSound": "CUSTOM:popotatipo.death",
     "stepSound": "",
-    "raidCelebrationSound": "",
+    "raidCelebrationSound": "CUSTOM:popotatipo.laugh",
     "entityDataEntries": [],
     "whenMobDies": "PopotatipoPriGibieliSushchnosti",
     "whenThisMobKillsAnother": "PopotatipoThisEntityKillsAnotherOne",
