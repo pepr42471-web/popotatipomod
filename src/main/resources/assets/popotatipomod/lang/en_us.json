@@ -70,5 +70,12 @@
   "subtitles.popotatipo.laugh": "Popotatipo laughing",
   "subtitles.genadigorin.hurt": "Genadi Gorin hurt",
   "subtitles.genadigorin.laugh": "Genadi Gorin laughing",
-  "subtitles.genadigorin.death": "Genadi Gorin Death"
+  "subtitles.genadigorin.death": "Genadi Gorin Death",
+  "item.popotatipomod.popratipium_nugget": "Popratipium Nugget",
+  "item.popotatipomod.mini_nuke": "Mini Nuke",
+  "entity.popotatipomod.ignati_lapkin": "Ignati Lapkin",
+  "item.popotatipomod.ignati_lapkin_spawn_egg": "Ignati Lapkin Spawn Egg",
+  "subtitles.ignatilapkin.hurt": "Ignati Lapkin damage",
+  "subtitles.ignatilapkin.death": "Ignati Lapkin died",
+  "subtitles.ignatilapkin.say": "Ignati Lapkin say"
 }

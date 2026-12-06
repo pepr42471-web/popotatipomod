@@ -26,7 +26,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "popotatipomod:popratipium_ingot",
+          "name": "popotatipomod:popratipium_nugget",
           "weight": 1,
           "modifier": [
             {

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a"
+  ],
+  "key": {
+    "a": "popotatipomod:popratipium_ingot"
+  },
+  "result": {
+    "id": "popotatipomod:popratipium_nugget",
+    "count": 9
+  }
+}

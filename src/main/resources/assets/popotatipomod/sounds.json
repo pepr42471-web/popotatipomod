@@ -165,5 +165,44 @@
         "stream": false
       }
     ]
+  },
+  "ignatilapkin.hurt": {
+    "subtitle": "subtitles.ignatilapkin.hurt",
+    "sounds": [
+      {
+        "name": "popotatipomod:ign_shoved",
+        "stream": false
+      }
+    ]
+  },
+  "ignatilapkin.death": {
+    "subtitle": "subtitles.ignatilapkin.death",
+    "sounds": [
+      {
+        "name": "popotatipomod:ign_scream",
+        "stream": false
+      }
+    ]
+  },
+  "ignatilapkin.say": {
+    "subtitle": "subtitles.ignatilapkin.say",
+    "sounds": [
+      {
+        "name": "popotatipomod:ign_soda",
+        "stream": false
+      },
+      {
+        "name": "popotatipomod:ign_talk_1",
+        "stream": false
+      },
+      {
+        "name": "popotatipomod:ign_talk_2",
+        "stream": false
+      },
+      {
+        "name": "popotatipomod:ign_talk_3",
+        "stream": false
+      }
+    ]
   }
 }

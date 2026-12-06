@@ -51,6 +51,12 @@ public class PopotatipomodModEntities {
 					.ridingOffset(-0.6f)
 
 					.sized(0.6f, 1.8f));
+	public static final DeferredHolder<EntityType<?>, EntityType<FlyingMiniNukeEntity>> FLYING_MINI_NUKE = register("flying_mini_nuke",
+			EntityType.Builder.<FlyingMiniNukeEntity>of(FlyingMiniNukeEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
+	public static final DeferredHolder<EntityType<?>, EntityType<IgnatiLapkinEntity>> IGNATI_LAPKIN = register("ignati_lapkin",
+			EntityType.Builder.<IgnatiLapkinEntity>of(IgnatiLapkinEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.ridingOffset(-0.6f).notInPeaceful().sized(0.6f, 1.8f));
 
 	// Start of user code block custom entities
 	// End of user code block custom entities
@@ -64,6 +70,7 @@ public class PopotatipomodModEntities {
 		GenadiGorinEntity.init(event);
 		GenadiGorinShooterEntity.init(event);
 		MisuwawaEntity.init(event);
+		IgnatiLapkinEntity.init(event);
 	}
 
 	@SubscribeEvent
@@ -72,5 +79,6 @@ public class PopotatipomodModEntities {
 		event.put(GENADI_GORIN.get(), GenadiGorinEntity.createAttributes().build());
 		event.put(GENADI_GORIN_SHOOTER.get(), GenadiGorinShooterEntity.createAttributes().build());
 		event.put(MISUWAWA.get(), MisuwawaEntity.createAttributes().build());
+		event.put(IGNATI_LAPKIN.get(), IgnatiLapkinEntity.createAttributes().build());
 	}
 }

@@ -5,6 +5,7 @@ package net.popotatipodevs.popotatipomod.init;
 
 import net.popotatipodevs.popotatipomod.client.renderer.PopotatipoRenderer;
 import net.popotatipodevs.popotatipomod.client.renderer.MisuwawaRenderer;
+import net.popotatipodevs.popotatipomod.client.renderer.IgnatiLapkinRenderer;
 import net.popotatipodevs.popotatipomod.client.renderer.GenadiGorinShooterRenderer;
 import net.popotatipodevs.popotatipomod.client.renderer.GenadiGorinRenderer;
 
@@ -28,5 +29,7 @@ public class PopotatipomodModEntityRenderers {
 		event.registerEntityRenderer(PopotatipomodModEntities.FALLING_TSAR_BOMBA.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(PopotatipomodModEntities.FLYING_COPPER_BALL.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(PopotatipomodModEntities.MISUWAWA.get(), MisuwawaRenderer::new);
+		event.registerEntityRenderer(PopotatipomodModEntities.FLYING_MINI_NUKE.get(), ThrownItemRenderer::new);
+		event.registerEntityRenderer(PopotatipomodModEntities.IGNATI_LAPKIN.get(), IgnatiLapkinRenderer::new);
 	}
 }

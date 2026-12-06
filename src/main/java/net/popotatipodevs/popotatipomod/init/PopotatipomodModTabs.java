@@ -26,6 +26,7 @@ public class PopotatipomodModTabs {
 				tabData.accept(PopotatipomodModItems.GENADI_GORIN_SHOOTER_SPAWN_EGG.get());
 				tabData.accept(PopotatipomodModItems.GENADI_GORIN_SPAWN_EGG.get());
 				tabData.accept(PopotatipomodModItems.MISUWAWA_SPAWN_EGG.get());
+				tabData.accept(PopotatipomodModItems.IGNATI_LAPKIN_SPAWN_EGG.get());
 				tabData.accept(PopotatipomodModItems.EMPTY_CAN.get());
 				tabData.accept(PopotatipomodModItems.STEW.get());
 				tabData.accept(PopotatipomodModItems.CYANIDE.get());
@@ -35,6 +36,7 @@ public class PopotatipomodModTabs {
 				tabData.accept(PopotatipomodModItems.WRENCH.get());
 				tabData.accept(PopotatipomodModItems.THROWABLE_WRENCH.get());
 				tabData.accept(PopotatipomodModItems.ANTIMATTER.get());
+				tabData.accept(PopotatipomodModItems.MINI_NUKE.get());
 				tabData.accept(PopotatipomodModItems.NUKE.get());
 				tabData.accept(PopotatipomodModItems.TSAR_BOMBA.get());
 				tabData.accept(PopotatipomodModBlocks.ELECRIC_PANEL.get().asItem());
@@ -44,6 +46,7 @@ public class PopotatipomodModTabs {
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
 		if (tabData.getTabKey() == CreativeModeTabs.INGREDIENTS) {
 			tabData.accept(PopotatipomodModItems.POPRATIPIUM_INGOT.get());
+			tabData.accept(PopotatipomodModItems.POPRATIPIUM_NUGGET.get());
 		} else if (tabData.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
 			tabData.accept(PopotatipomodModBlocks.POPRATIPIUM_BLOCK.get().asItem());
 			tabData.accept(PopotatipomodModBlocks.ANTIMATTER_BLOCK.get().asItem());

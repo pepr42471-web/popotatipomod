@@ -71,5 +71,12 @@
   "subtitles.popotatipo.laugh": "Попотатипо смеется",
   "subtitles.genadigorin.hurt": "Геннадий Горин ранен",
   "subtitles.genadigorin.laugh": "Геннадий Горин умер",
-  "subtitles.genadigorin.death": "Геннадий Горин смеется"
+  "subtitles.genadigorin.death": "Геннадий Горин смеется",
+  "item.popotatipomod.popratipium_nugget": "Попратиповый самородок",
+  "item.popotatipomod.mini_nuke": "Мини ядерка",
+  "entity.popotatipomod.ignati_lapkin": "Игнатий Лапкин",
+  "item.popotatipomod.ignati_lapkin_spawn_egg": "Яйцо призыва Игнатия Лапкина",
+  "subtitles.ignatilapkin.hurt": "Игнатий Лапкин ранен",
+  "subtitles.ignatilapkin.death": "Игнатий Лапкин умер",
+  "subtitles.ignatilapkin.say": "Игнатий Лапкин говорит"
 }

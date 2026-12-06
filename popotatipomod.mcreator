@@ -1669,6 +1669,199 @@
           "src/main/java/net/popotatipodevs/popotatipomod/mixin/EntityAccessorMixin.java"
         ]
       }
+    },
+    {
+      "name": "PopratipiumNugget",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_nugget",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/items/popratipium_nugget.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/PopratipiumNuggetItem.java",
+          "src/main/resources/assets/popotatipomod/models/item/popratipium_nugget.json"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumNuggetCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_nugget_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/popratipium_nugget_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/popratipium_nugget_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "PopratipiumNuggetToIngot",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "popratipium_nugget_to_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/advancement/recipes/popratipium_nugget_to_ingot.json",
+          "src/main/resources/data/popotatipomod/recipe/popratipium_nugget_to_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "MiniNuke",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mini_nuke",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/models/item/mini_nuke.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/item/MiniNukeItem.java",
+          "src/main/resources/assets/popotatipomod/items/mini_nuke.json"
+        ]
+      }
+    },
+    {
+      "name": "FlyingMiniNuke",
+      "type": "projectile",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "flying_mini_nuke",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/FlyingMiniNukeEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "MicroNuclearTrigger",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "micro_nuclear_trigger",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/MicroNuclearTriggerProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "MiniNukeCraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mini_nuke_craft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/popotatipomod/recipe/mini_nuke_craft.json",
+          "src/main/resources/data/popotatipomod/advancement/recipes/mini_nuke_craft.json"
+        ]
+      }
+    },
+    {
+      "name": "IgnatiLapkinItIsStruckByLightning",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ignati_lapkin_it_is_struck_by_lightning",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/IgnatiLapkinItIsStruckByLightningProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "IgnatiLapkinEntityDies",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ignati_lapkin_entity_dies",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/IgnatiLapkinEntityDiesProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "IgnatiLapkin",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ignati_lapkin",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/models/item/ignati_lapkin_spawn_egg.json",
+          "src/main/resources/data/popotatipomod/neoforge/biome_modifier/ignati_lapkin_biome_modifier.json",
+          "src/main/resources/assets/popotatipomod/items/ignati_lapkin_spawn_egg.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/client/renderer/IgnatiLapkinRenderer.java",
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/IgnatiLapkinEntity.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -1806,6 +1999,33 @@
       ],
       "category": "neutral",
       "subtitle": "Popotatipo laughing"
+    },
+    {
+      "name": "ignatilapkin.hurt",
+      "files": [
+        "ign_shoved"
+      ],
+      "category": "neutral",
+      "subtitle": "Ignati Lapkin damage"
+    },
+    {
+      "name": "ignatilapkin.death",
+      "files": [
+        "ign_scream"
+      ],
+      "category": "neutral",
+      "subtitle": "Ignati Lapkin died"
+    },
+    {
+      "name": "ignatilapkin.say",
+      "files": [
+        "ign_soda",
+        "ign_talk_1",
+        "ign_talk_2",
+        "ign_talk_3"
+      ],
+      "category": "neutral",
+      "subtitle": "Ignati Lapkin say"
     }
   ],
   "tag_elements": {
@@ -1931,6 +2151,7 @@
       "GenadiGorinShooter",
       "GenadiGorin",
       "Misuwawa",
+      "IgnatiLapkin",
       "EmptyCan",
       "Stew",
       "Cyanide",
@@ -1940,6 +2161,7 @@
       "Wrench",
       "ThrowableWrench",
       "Antimatter",
+      "MiniNuke",
       "Nuke",
       "TsarBomba",
       "ElecricPanel"
@@ -2018,7 +2240,14 @@
       "subtitles.popotatipo.laugh": "Popotatipo laughing",
       "subtitles.genadigorin.hurt": "Genadi Gorin hurt",
       "subtitles.genadigorin.laugh": "Genadi Gorin laughing",
-      "subtitles.genadigorin.death": "Genadi Gorin Death"
+      "subtitles.genadigorin.death": "Genadi Gorin Death",
+      "item.popotatipomod.popratipium_nugget": "Popratipium Nugget",
+      "item.popotatipomod.mini_nuke": "Mini Nuke",
+      "entity.popotatipomod.ignati_lapkin": "Ignati Lapkin",
+      "item.popotatipomod.ignati_lapkin_spawn_egg": "Ignati Lapkin Spawn Egg",
+      "subtitles.ignatilapkin.hurt": "Ignati Lapkin damage",
+      "subtitles.ignatilapkin.death": "Ignati Lapkin died",
+      "subtitles.ignatilapkin.say": "Ignati Lapkin say"
     },
     "ru_ru": {
       "item_group.popotatipomod.popotatipomod": "Мод Попотатипо",
@@ -2093,7 +2322,14 @@
       "subtitles.popotatipo.laugh": "Попотатипо смеется",
       "subtitles.genadigorin.hurt": "Геннадий Горин ранен",
       "subtitles.genadigorin.laugh": "Геннадий Горин умер",
-      "subtitles.genadigorin.death": "Геннадий Горин смеется"
+      "subtitles.genadigorin.death": "Геннадий Горин смеется",
+      "item.popotatipomod.popratipium_nugget": "Попратиповый самородок",
+      "item.popotatipomod.mini_nuke": "Мини ядерка",
+      "entity.popotatipomod.ignati_lapkin": "Игнатий Лапкин",
+      "item.popotatipomod.ignati_lapkin_spawn_egg": "Яйцо призыва Игнатия Лапкина",
+      "subtitles.ignatilapkin.hurt": "Игнатий Лапкин ранен",
+      "subtitles.ignatilapkin.death": "Игнатий Лапкин умер",
+      "subtitles.ignatilapkin.say": "Игнатий Лапкин говорит"
     }
   },
   "metadata": {
@@ -2124,7 +2360,7 @@
   "workspaceSettings": {
     "modid": "popotatipomod",
     "modName": "popotatipo-mod",
-    "version": "1.0.64 beta",
+    "version": "1.0.65 beta",
     "description": "Мод на попотатипо добавляющая не только его",
     "author": "rebliW",
     "websiteURL": "https://t.me/ecrode9295",

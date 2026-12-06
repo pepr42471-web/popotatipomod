@@ -34,7 +34,7 @@
         "entries": [
           {
             "type": "item",
-            "item": "CUSTOM:PopratipiumIngot",
+            "item": "CUSTOM:PopratipiumNugget",
             "weight": 1,
             "minCount": 0,
             "maxCount": 7,
@@ -215,6 +215,7 @@
         ]
       }
     ],
+    "lootTableToModify": "",
     "name": "chests/hammam_chest",
     "namespace": "mod"
   }

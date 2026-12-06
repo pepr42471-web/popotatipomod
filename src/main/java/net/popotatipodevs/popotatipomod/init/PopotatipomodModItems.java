@@ -41,6 +41,9 @@ public class PopotatipomodModItems {
 	public static final DeferredItem<Item> TSAR_BOMBA;
 	public static final DeferredItem<Item> COPPER_BALL;
 	public static final DeferredItem<Item> MISUWAWA_SPAWN_EGG;
+	public static final DeferredItem<Item> POPRATIPIUM_NUGGET;
+	public static final DeferredItem<Item> MINI_NUKE;
+	public static final DeferredItem<Item> IGNATI_LAPKIN_SPAWN_EGG;
 	static {
 		POPOTATIPO_SPAWN_EGG = register("popotatipo_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(PopotatipomodModEntities.POPOTATIPO.get())));
 		HAMMER = register("hammer", HammerItem::new);
@@ -63,6 +66,9 @@ public class PopotatipomodModItems {
 		TSAR_BOMBA = register("tsar_bomba", TsarBombaItem::new);
 		COPPER_BALL = register("copper_ball", CopperBallItem::new);
 		MISUWAWA_SPAWN_EGG = register("misuwawa_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(PopotatipomodModEntities.MISUWAWA.get())));
+		POPRATIPIUM_NUGGET = register("popratipium_nugget", PopratipiumNuggetItem::new);
+		MINI_NUKE = register("mini_nuke", MiniNukeItem::new);
+		IGNATI_LAPKIN_SPAWN_EGG = register("ignati_lapkin_spawn_egg", properties -> new SpawnEggItem(properties.spawnEgg(PopotatipomodModEntities.IGNATI_LAPKIN.get())));
 	}
 
 	// Start of user code block custom items
