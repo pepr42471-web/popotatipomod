@@ -1623,7 +1623,6 @@
       "registry_name": "entrace_plains",
       "metadata": {
         "files": [
-          "src/main/resources/data/popotatipomod/worldgen/material_rule/entrace_plains_surface.json",
           "src/main/resources/data/popotatipomod/worldgen/biome/entrace_plains.json"
         ]
       }
@@ -1860,6 +1859,18 @@
           "src/main/resources/assets/popotatipomod/items/ignati_lapkin_spawn_egg.json",
           "src/main/java/net/popotatipodevs/popotatipomod/client/renderer/IgnatiLapkinRenderer.java",
           "src/main/java/net/popotatipodevs/popotatipomod/entity/IgnatiLapkinEntity.java"
+        ]
+      }
+    },
+    {
+      "name": "Beta",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "beta",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/command/BetaCommand.java"
         ]
       }
     }
@@ -2335,15 +2346,11 @@
   "metadata": {
     "files": [
       "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModAttributes.java",
-      "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModBiomes.java",
-      "src/main/java/net/popotatipodevs/popotatipomod/mixin/NoiseGeneratorSettingsMixin.java",
-      "src/main/java/net/popotatipodevs/popotatipomod/mixin/BiomeSourcePresetMixin.java",
       "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModEntityRenderers.java",
       "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModEntities.java",
       "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModItems.java",
       "src/main/resources/META-INF/enumextensions.json",
       "src/main/java/net/popotatipodevs/popotatipomod/init/PopotatipomodModBlocks.java",
-      "src/main/resources/META-INF/accesstransformer.cfg",
       "src/main/resources/popotatipomod.mixins.json",
       "src/main/java/net/popotatipodevs/popotatipomod/PopotatipomodMod.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
@@ -2360,7 +2367,7 @@
   "workspaceSettings": {
     "modid": "popotatipomod",
     "modName": "popotatipo-mod",
-    "version": "1.0.65 beta",
+    "version": "1.0.66 beta",
     "description": "Мод на попотатипо добавляющая не только его",
     "author": "rebliW",
     "websiteURL": "https://t.me/ecrode9295",

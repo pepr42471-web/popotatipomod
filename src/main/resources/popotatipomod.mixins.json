@@ -3,8 +3,6 @@
   "package": "net.popotatipodevs.popotatipomod.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "NoiseGeneratorSettingsMixin",
-    "BiomeSourcePresetMixin",
     "AllowMobCreativeAttackMixin",
     "GennadiGorinShooterAttacksMixin",
     "AllowSlimeSpectatorAttackMixin",
