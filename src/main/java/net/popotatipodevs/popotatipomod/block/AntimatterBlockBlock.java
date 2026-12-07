@@ -28,6 +28,11 @@ public class AntimatterBlockBlock extends Block {
 	}
 
 	@Override
+	public int getLightDampening(BlockState state) {
+		return 15;
+	}
+
+	@Override
 	public void onPlace(BlockState blockstate, Level world, BlockPos pos, BlockState oldState, boolean moving) {
 		super.onPlace(blockstate, world, pos, oldState, moving);
 		AntimatterBlockBlockAddedProcedure.execute(world, pos.getX(), pos.getY(), pos.getZ());

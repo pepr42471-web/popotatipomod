@@ -17,7 +17,7 @@ import net.minecraft.core.BlockPos;
 
 public class PopratipiumRudaBlock extends Block {
 	public PopratipiumRudaBlock(BlockBehaviour.Properties properties) {
-		super(properties.strength(20f, 120f));
+		super(properties.strength(20f, 120f).requiresCorrectToolForDrops());
 	}
 
 	@Override

@@ -1861,18 +1861,6 @@
           "src/main/java/net/popotatipodevs/popotatipomod/entity/IgnatiLapkinEntity.java"
         ]
       }
-    },
-    {
-      "name": "Beta",
-      "type": "command",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "beta",
-      "metadata": {
-        "files": [
-          "src/main/java/net/popotatipodevs/popotatipomod/command/BetaCommand.java"
-        ]
-      }
     }
   ],
   "variable_elements": [],
@@ -2140,20 +2128,22 @@
       "~ElecricPanel@CUSTOM:ElecricPanel"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~AntimatterBlock@CUSTOM:AntimatterBlock",
       "~PopratipiumRuda@CUSTOM:PopratipiumRuda",
-      "~PopratipiumBlock@CUSTOM:PopratipiumBlock"
+      "~PopratipiumBlock@CUSTOM:PopratipiumBlock",
+      "~AntimatterBlock@CUSTOM:AntimatterBlock"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
-      "~AntimatterBlock@CUSTOM:AntimatterBlock",
       "~PopratipiumRuda@CUSTOM:PopratipiumRuda",
-      "~PopratipiumBlock@CUSTOM:PopratipiumBlock"
-    ],
-    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~PopratipiumBlock@CUSTOM:PopratipiumBlock",
       "~AntimatterBlock@CUSTOM:AntimatterBlock"
     ],
     "ENTITIES:minecraft:undead": [
       "~Popotatipo@CUSTOM:Popotatipo"
+    ],
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~PopratipiumRuda@CUSTOM:PopratipiumRuda",
+      "~PopratipiumBlock@CUSTOM:PopratipiumBlock",
+      "~AntimatterBlock@CUSTOM:AntimatterBlock"
     ]
   },
   "tab_element_order": {
@@ -2367,7 +2357,7 @@
   "workspaceSettings": {
     "modid": "popotatipomod",
     "modName": "popotatipo-mod",
-    "version": "1.0.66 beta",
+    "version": "1.0.67 alpha",
     "description": "Мод на попотатипо добавляющая не только его",
     "author": "rebliW",
     "websiteURL": "https://t.me/ecrode9295",

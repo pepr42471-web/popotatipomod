@@ -18,7 +18,7 @@ import javax.annotation.Nullable;
 
 public class PopratipiumBlockBlock extends Block {
 	public PopratipiumBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.sound(SoundType.IRON).strength(20f, 120f));
+		super(properties.sound(SoundType.IRON).strength(20f, 120f).requiresCorrectToolForDrops());
 	}
 
 	@Override

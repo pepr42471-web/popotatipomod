@@ -4,7 +4,7 @@ license="WTFPL"
 
 [[mods]]
 modId="popotatipomod"
-version="1.0.66.beta"
+version="1.0.67.alpha"
 displayName="popotatipo-mod"
 displayURL="https://t.me/ecrode9295"
 bannerFile="popotatipomod:textures/pack.png"

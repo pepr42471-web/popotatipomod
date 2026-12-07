@@ -60,7 +60,7 @@
     "xpAmountMin": 10,
     "xpAmountMax": 24,
     "useLootTableForDrops": false,
-    "requiresCorrectTool": false,
+    "requiresCorrectTool": true,
     "enchantPowerBonus": 0.0,
     "plantsGrowOn": false,
     "canRedstoneConnect": false,
