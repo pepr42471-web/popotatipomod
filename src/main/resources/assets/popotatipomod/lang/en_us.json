@@ -77,5 +77,9 @@
   "item.popotatipomod.ignati_lapkin_spawn_egg": "Ignati Lapkin Spawn Egg",
   "subtitles.ignatilapkin.hurt": "Ignati Lapkin damage",
   "subtitles.ignatilapkin.death": "Ignati Lapkin died",
-  "subtitles.ignatilapkin.say": "Ignati Lapkin say"
+  "subtitles.ignatilapkin.say": "Ignati Lapkin say",
+  "item.popotatipomod.son_of_popotatipo_spawn_egg": "Son Of Popotatipo Spawn Egg",
+  "entity.popotatipomod.son_of_popotatipo": "Son Of Popotatipo",
+  "item.popotatipomod.tom_pearl_spawn_egg": "Tom Pearl Spawn Egg",
+  "entity.popotatipomod.tom_pearl": "Tom Pearl"
 }

@@ -1861,6 +1861,98 @@
           "src/main/java/net/popotatipodevs/popotatipomod/entity/IgnatiLapkinEntity.java"
         ]
       }
+    },
+    {
+      "name": "ElecricPanelOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "elecric_panel_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/ElecricPanelOnTickUpdateProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ElecricPanelOnBlockRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "elecric_panel_on_block_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/procedures/ElecricPanelOnBlockRightclickedProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "SonOfPopotatipo",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "son_of_popotatipo",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/popotatipomod/models/item/son_of_popotatipo_spawn_egg.json",
+          "src/main/resources/data/popotatipomod/neoforge/biome_modifier/son_of_popotatipo_biome_modifier.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/SonOfPopotatipoEntity.java",
+          "src/main/java/net/popotatipodevs/popotatipomod/client/renderer/SonOfPopotatipoRenderer.java",
+          "src/main/resources/assets/popotatipomod/items/son_of_popotatipo_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "TomPearl",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tom_pearl",
+      "metadata": {
+        "files": [
+          "src/main/java/net/popotatipodevs/popotatipomod/client/renderer/TomPearlRenderer.java",
+          "src/main/resources/assets/popotatipomod/items/tom_pearl_spawn_egg.json",
+          "src/main/resources/assets/popotatipomod/models/item/tom_pearl_spawn_egg.json",
+          "src/main/resources/data/popotatipomod/neoforge/biome_modifier/tom_pearl_biome_modifier.json",
+          "src/main/java/net/popotatipodevs/popotatipomod/entity/TomPearlEntity.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2124,26 +2216,26 @@
     "ITEMS:minecraft:meat": [
       "~Stew@CUSTOM:Stew"
     ],
-    "BLOCKS:minecraft:washed_away_by_fluids": [
-      "~ElecricPanel@CUSTOM:ElecricPanel"
-    ],
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~AntimatterBlock@CUSTOM:AntimatterBlock",
       "~PopratipiumRuda@CUSTOM:PopratipiumRuda",
-      "~PopratipiumBlock@CUSTOM:PopratipiumBlock",
-      "~AntimatterBlock@CUSTOM:AntimatterBlock"
+      "~PopratipiumBlock@CUSTOM:PopratipiumBlock"
     ],
     "BLOCKS:minecraft:blocks_motion_no_leaves": [
+      "~AntimatterBlock@CUSTOM:AntimatterBlock",
       "~PopratipiumRuda@CUSTOM:PopratipiumRuda",
-      "~PopratipiumBlock@CUSTOM:PopratipiumBlock",
-      "~AntimatterBlock@CUSTOM:AntimatterBlock"
+      "~PopratipiumBlock@CUSTOM:PopratipiumBlock"
     ],
     "ENTITIES:minecraft:undead": [
       "~Popotatipo@CUSTOM:Popotatipo"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
+      "~AntimatterBlock@CUSTOM:AntimatterBlock",
       "~PopratipiumRuda@CUSTOM:PopratipiumRuda",
-      "~PopratipiumBlock@CUSTOM:PopratipiumBlock",
-      "~AntimatterBlock@CUSTOM:AntimatterBlock"
+      "~PopratipiumBlock@CUSTOM:PopratipiumBlock"
+    ],
+    "BLOCKS:minecraft:washed_away_by_fluids": [
+      "~ElecricPanel@CUSTOM:ElecricPanel"
     ]
   },
   "tab_element_order": {
@@ -2153,6 +2245,8 @@
       "GenadiGorin",
       "Misuwawa",
       "IgnatiLapkin",
+      "SonOfPopotatipo",
+      "TomPearl",
       "EmptyCan",
       "Stew",
       "Cyanide",
@@ -2248,7 +2342,11 @@
       "item.popotatipomod.ignati_lapkin_spawn_egg": "Ignati Lapkin Spawn Egg",
       "subtitles.ignatilapkin.hurt": "Ignati Lapkin damage",
       "subtitles.ignatilapkin.death": "Ignati Lapkin died",
-      "subtitles.ignatilapkin.say": "Ignati Lapkin say"
+      "subtitles.ignatilapkin.say": "Ignati Lapkin say",
+      "item.popotatipomod.son_of_popotatipo_spawn_egg": "Son Of Popotatipo Spawn Egg",
+      "entity.popotatipomod.son_of_popotatipo": "Son Of Popotatipo",
+      "item.popotatipomod.tom_pearl_spawn_egg": "Tom Pearl Spawn Egg",
+      "entity.popotatipomod.tom_pearl": "Tom Pearl"
     },
     "ru_ru": {
       "item_group.popotatipomod.popotatipomod": "Мод Попотатипо",
@@ -2330,7 +2428,11 @@
       "item.popotatipomod.ignati_lapkin_spawn_egg": "Яйцо призыва Игнатия Лапкина",
       "subtitles.ignatilapkin.hurt": "Игнатий Лапкин ранен",
       "subtitles.ignatilapkin.death": "Игнатий Лапкин умер",
-      "subtitles.ignatilapkin.say": "Игнатий Лапкин говорит"
+      "subtitles.ignatilapkin.say": "Игнатий Лапкин говорит",
+      "item.popotatipomod.son_of_popotatipo_spawn_egg": "Son Of Popotatipo Spawn Egg",
+      "entity.popotatipomod.son_of_popotatipo": "Son Of Popotatipo",
+      "item.popotatipomod.tom_pearl_spawn_egg": "Tom Pearl Spawn Egg",
+      "entity.popotatipomod.tom_pearl": "Tom Pearl"
     }
   },
   "metadata": {
@@ -2357,7 +2459,7 @@
   "workspaceSettings": {
     "modid": "popotatipomod",
     "modName": "popotatipo-mod",
-    "version": "1.0.67 alpha",
+    "version": "1.0.68 alpha",
     "description": "Мод на попотатипо добавляющая не только его",
     "author": "rebliW",
     "websiteURL": "https://t.me/ecrode9295",

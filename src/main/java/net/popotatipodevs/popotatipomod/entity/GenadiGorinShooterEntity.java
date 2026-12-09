@@ -50,7 +50,7 @@ public class GenadiGorinShooterEntity extends Raider implements RangedAttackMob 
 
 	public GenadiGorinShooterEntity(EntityType<GenadiGorinShooterEntity> type, Level world) {
 		super(type, world);
-		xpReward = 5;
+		xpReward = 1200;
 		setNoAi(false);
 		this.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(PopotatipomodModItems.HAMMER.get()));
 	}

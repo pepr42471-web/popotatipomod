@@ -1,0 +1,134 @@
+{
+  "_fv": 92,
+  "_type": "livingentity",
+  "definition": {
+    "mobName": "Son Of Popotatipo",
+    "mobLabel": "",
+    "mobModelName": "Biped",
+    "mobModelTexture": "minecraft-skin.png",
+    "transparentModelCondition": {
+      "fixedValue": false
+    },
+    "isShakingCondition": {
+      "fixedValue": false
+    },
+    "solidBoundingBox": {
+      "fixedValue": false
+    },
+    "visualScale": {
+      "fixedValue": 1.0
+    },
+    "boundingBoxScale": {
+      "fixedValue": 1.0
+    },
+    "modelLayers": [],
+    "animations": [],
+    "modelWidth": 0.6,
+    "modelHeight": 1.8,
+    "modelShadowSize": 0.5,
+    "mountedYOffset": 0.0,
+    "hasSpawnEgg": true,
+    "spawnEggBaseColor": {
+      "value": -16777216,
+      "falpha": 0.0
+    },
+    "spawnEggDotColor": {
+      "value": -65536,
+      "falpha": 0.0
+    },
+    "spawnEggTexture": "",
+    "creativeTabs": [
+      "CUSTOM:Popotatipomod"
+    ],
+    "isBoss": false,
+    "bossBarColor": "PINK",
+    "bossBarType": "PROGRESS",
+    "equipmentMainHand": "CUSTOM:Wrench",
+    "equipmentOffHand": "",
+    "equipmentHelmet": "",
+    "equipmentBody": "",
+    "equipmentLeggings": "",
+    "equipmentBoots": "",
+    "mobBehaviourType": "Mob",
+    "mobCreatureType": "UNDEFINED",
+    "attackStrength": 3,
+    "attackKnockback": 0.0,
+    "knockbackResistance": 0.0,
+    "movementSpeed": 0.3,
+    "stepHeight": 0.6,
+    "armorBaseValue": 0.0,
+    "trackingRange": 64,
+    "followRange": 16,
+    "health": 26,
+    "xpAmount": 10,
+    "waterMob": false,
+    "breatheUnderwater": {
+      "fixedValue": false
+    },
+    "pushedByFluids": {
+      "fixedValue": true
+    },
+    "flyingMob": false,
+    "inventorySize": 9,
+    "inventoryStackSize": 99,
+    "disableCollisions": false,
+    "ridable": false,
+    "canControlForward": false,
+    "canControlStrafe": false,
+    "immuneToFire": false,
+    "immuneToArrows": false,
+    "immuneToFallDamage": false,
+    "immuneToCactus": false,
+    "immuneToDrowning": false,
+    "immuneToLightning": false,
+    "immuneToPotions": false,
+    "immuneToPlayer": false,
+    "immuneToExplosion": false,
+    "immuneToTrident": false,
+    "immuneToAnvil": false,
+    "immuneToWither": false,
+    "immuneToDragonBreath": false,
+    "mobDrop": "",
+    "livingSound": "",
+    "hurtSound": "entity.generic.hurt",
+    "deathSound": "entity.generic.death",
+    "stepSound": "",
+    "raidCelebrationSound": "",
+    "entityDataEntries": [],
+    "hasAI": true,
+    "aiBase": "(none)",
+    "aixml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"aitasks_container\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"attack_on_collide\"><field name=\"speed\">1.2</field><field name=\"longmemory\">FALSE</field><field name=\"condition\">null,null</field><next><block type=\"attack_entity\"><field name=\"insight\">FALSE</field><field name=\"nearby\">FALSE</field><field name=\"entity\">EntityPlayer</field><field name=\"condition\">null,null</field><next><block type=\"attack_entity\"><field name=\"insight\">FALSE</field><field name=\"nearby\">FALSE</field><field name=\"entity\">CUSTOM:Misuwawa</field><field name=\"condition\">null,null</field><next><block type=\"wander\"><field name=\"speed\">1</field><field name=\"condition\">null,null</field><next><block type=\"attack_action\"><field name=\"callhelp\">FALSE</field><field name=\"condition\">null,null</field><next><block type=\"look_around\"><field name=\"condition\">null,null</field><next><block type=\"swim_in_water\"><field name=\"condition\">null,null</field><next><block type=\"java_code\"><field name=\"CODE\">// 1. Следовать за popotatipomod:popotatipo&amp;#10;this.goalSelector.addGoal(3, new net.minecraft.world.entity.ai.goal.Goal() {&amp;#10;    private net.minecraft.world.entity.LivingEntity friend;&amp;#10;&amp;#10;    private boolean isFriend(net.minecraft.world.entity.Entity e) {&amp;#10;        var key = net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(e.getType());&amp;#10;        return key != null &amp;&amp; \"popotatipomod:popotatipo\".equals(key.toString());&amp;#10;    }&amp;#10;&amp;#10;    @Override&amp;#10;    public boolean canUse() {&amp;#10;        var list = SonOfPopotatipoEntity.this.level().getEntitiesOfClass(&amp;#10;            net.minecraft.world.entity.LivingEntity.class, &amp;#10;            SonOfPopotatipoEntity.this.getBoundingBox().inflate(16.0D), &amp;#10;            this::isFriend&amp;#10;        );&amp;#10;        if (!list.isEmpty()) {&amp;#10;            this.friend = list.get(0);&amp;#10;            return SonOfPopotatipoEntity.this.distanceToSqr(this.friend) &gt; 9.0D;&amp;#10;        }&amp;#10;        return false;&amp;#10;    }&amp;#10;&amp;#10;    @Override&amp;#10;    public boolean canContinueToUse() {&amp;#10;        return this.friend != null &amp;&amp; this.friend.isAlive() &amp;&amp; SonOfPopotatipoEntity.this.distanceToSqr(this.friend) &gt; 4.0D;&amp;#10;    }&amp;#10;&amp;#10;    @Override&amp;#10;    public void tick() {&amp;#10;        if (this.friend != null) {&amp;#10;            SonOfPopotatipoEntity.this.getLookControl().setLookAt(this.friend, 10.0F, SonOfPopotatipoEntity.this.getMaxHeadXRot());&amp;#10;            SonOfPopotatipoEntity.this.getNavigation().moveTo(this.friend, 1.1D);&amp;#10;        }&amp;#10;    }&amp;#10;});&amp;#10;&amp;#10;// 2. Защищать popotatipomod:popotatipo&amp;#10;this.targetSelector.addGoal(2, new net.minecraft.world.entity.ai.goal.target.TargetGoal(this, false) {&amp;#10;    private net.minecraft.world.entity.LivingEntity attacker;&amp;#10;&amp;#10;    private boolean isFriend(net.minecraft.world.entity.Entity e) {&amp;#10;        var key = net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(e.getType());&amp;#10;        return key != null &amp;&amp; \"popotatipomod:popotatipo\".equals(key.toString());&amp;#10;    }&amp;#10;&amp;#10;    @Override&amp;#10;    public boolean canUse() {&amp;#10;        var friends = this.mob.level().getEntitiesOfClass(&amp;#10;            net.minecraft.world.entity.LivingEntity.class, &amp;#10;            this.mob.getBoundingBox().inflate(16.0D), &amp;#10;            this::isFriend&amp;#10;        );&amp;#10;        for (var f : friends) {&amp;#10;            net.minecraft.world.entity.LivingEntity hurtBy = f.getLastHurtByMob();&amp;#10;            if (hurtBy != null &amp;&amp; hurtBy.isAlive() &amp;&amp; hurtBy != this.mob &amp;&amp; !isFriend(hurtBy)) {&amp;#10;                this.attacker = hurtBy;&amp;#10;                return true;&amp;#10;            }&amp;#10;        }&amp;#10;        return false;&amp;#10;    }&amp;#10;&amp;#10;    @Override&amp;#10;    public void start() {&amp;#10;        this.mob.setTarget(this.attacker);&amp;#10;        super.start();&amp;#10;    }&amp;#10;});&amp;#10;&amp;#10;// 3. Не бить popotatipomod:popotatipo в ответ на случайный удар&amp;#10;this.targetSelector.addGoal(1, new net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal(this) {&amp;#10;    @Override&amp;#10;    public boolean canUse() {&amp;#10;        net.minecraft.world.entity.LivingEntity attacker = this.mob.getLastHurtByMob();&amp;#10;        if (attacker != null) {&amp;#10;            var key = net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getKey(attacker.getType());&amp;#10;            if (key != null &amp;&amp; \"popotatipomod:popotatipo\".equals(key.toString())) {&amp;#10;                return false;&amp;#10;            }&amp;#10;        }&amp;#10;        return super.canUse();&amp;#10;    }&amp;#10;});&amp;#10;</field></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></xml>",
+    "breedable": false,
+    "tameable": false,
+    "breedTriggerItems": [],
+    "ranged": false,
+    "rangedAttackItem": "",
+    "rangedItemType": "Default item",
+    "rangedAttackInterval": 20,
+    "rangedAttackRadius": 10.0,
+    "spawnThisMob": true,
+    "doesDespawnWhenIdle": true,
+    "spawningProbability": 20,
+    "mobSpawningType": "monster",
+    "minNumberOfMobsPerGroup": 4,
+    "maxNumberOfMobsPerGroup": 4,
+    "restrictionBiomes": [
+      "#minecraft:is_overworld"
+    ],
+    "spawnInDungeons": false,
+    "raidSpawnsCount": [
+      4,
+      3,
+      3,
+      4,
+      4,
+      4,
+      2
+    ],
+    "sensitiveToVibration": false,
+    "vibrationalEvents": [],
+    "vibrationSensitivityRadius": {
+      "fixedValue": 7.0
+    }
+  }
+}

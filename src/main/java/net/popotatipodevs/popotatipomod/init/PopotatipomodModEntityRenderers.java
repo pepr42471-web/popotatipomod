@@ -3,11 +3,7 @@
  */
 package net.popotatipodevs.popotatipomod.init;
 
-import net.popotatipodevs.popotatipomod.client.renderer.PopotatipoRenderer;
-import net.popotatipodevs.popotatipomod.client.renderer.MisuwawaRenderer;
-import net.popotatipodevs.popotatipomod.client.renderer.IgnatiLapkinRenderer;
-import net.popotatipodevs.popotatipomod.client.renderer.GenadiGorinShooterRenderer;
-import net.popotatipodevs.popotatipomod.client.renderer.GenadiGorinRenderer;
+import net.popotatipodevs.popotatipomod.client.renderer.*;
 
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -31,5 +27,7 @@ public class PopotatipomodModEntityRenderers {
 		event.registerEntityRenderer(PopotatipomodModEntities.MISUWAWA.get(), MisuwawaRenderer::new);
 		event.registerEntityRenderer(PopotatipomodModEntities.FLYING_MINI_NUKE.get(), ThrownItemRenderer::new);
 		event.registerEntityRenderer(PopotatipomodModEntities.IGNATI_LAPKIN.get(), IgnatiLapkinRenderer::new);
+		event.registerEntityRenderer(PopotatipomodModEntities.SON_OF_POPOTATIPO.get(), SonOfPopotatipoRenderer::new);
+		event.registerEntityRenderer(PopotatipomodModEntities.TOM_PEARL.get(), TomPearlRenderer::new);
 	}
 }

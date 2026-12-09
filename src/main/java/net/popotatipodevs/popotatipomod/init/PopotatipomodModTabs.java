@@ -27,6 +27,8 @@ public class PopotatipomodModTabs {
 				tabData.accept(PopotatipomodModItems.GENADI_GORIN_SPAWN_EGG.get());
 				tabData.accept(PopotatipomodModItems.MISUWAWA_SPAWN_EGG.get());
 				tabData.accept(PopotatipomodModItems.IGNATI_LAPKIN_SPAWN_EGG.get());
+				tabData.accept(PopotatipomodModItems.SON_OF_POPOTATIPO_SPAWN_EGG.get());
+				tabData.accept(PopotatipomodModItems.TOM_PEARL_SPAWN_EGG.get());
 				tabData.accept(PopotatipomodModItems.EMPTY_CAN.get());
 				tabData.accept(PopotatipomodModItems.STEW.get());
 				tabData.accept(PopotatipomodModItems.CYANIDE.get());

@@ -57,6 +57,16 @@ public class PopotatipomodModEntities {
 			EntityType.Builder.<IgnatiLapkinEntity>of(IgnatiLapkinEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.ridingOffset(-0.6f).notInPeaceful().sized(0.6f, 1.8f));
+	public static final DeferredHolder<EntityType<?>, EntityType<SonOfPopotatipoEntity>> SON_OF_POPOTATIPO = register("son_of_popotatipo",
+			EntityType.Builder.<SonOfPopotatipoEntity>of(SonOfPopotatipoEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.ridingOffset(-0.6f).notInPeaceful().sized(0.6f, 1.8f));
+	public static final DeferredHolder<EntityType<?>, EntityType<TomPearlEntity>> TOM_PEARL = register("tom_pearl",
+			EntityType.Builder.<TomPearlEntity>of(TomPearlEntity::new, MobCategory.CREATURE).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
+
+					.ridingOffset(-0.6f)
+
+					.sized(0.6f, 1.8f));
 
 	// Start of user code block custom entities
 	// End of user code block custom entities
@@ -71,6 +81,8 @@ public class PopotatipomodModEntities {
 		GenadiGorinShooterEntity.init(event);
 		MisuwawaEntity.init(event);
 		IgnatiLapkinEntity.init(event);
+		SonOfPopotatipoEntity.init(event);
+		TomPearlEntity.init(event);
 	}
 
 	@SubscribeEvent
@@ -80,5 +92,7 @@ public class PopotatipomodModEntities {
 		event.put(GENADI_GORIN_SHOOTER.get(), GenadiGorinShooterEntity.createAttributes().build());
 		event.put(MISUWAWA.get(), MisuwawaEntity.createAttributes().build());
 		event.put(IGNATI_LAPKIN.get(), IgnatiLapkinEntity.createAttributes().build());
+		event.put(SON_OF_POPOTATIPO.get(), SonOfPopotatipoEntity.createAttributes().build());
+		event.put(TOM_PEARL.get(), TomPearlEntity.createAttributes().build());
 	}
 }

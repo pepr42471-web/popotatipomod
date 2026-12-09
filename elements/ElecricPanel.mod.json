@@ -129,6 +129,8 @@
     "isFluidTank": false,
     "fluidCapacity": 8000,
     "fluidRestrictions": [],
+    "onRightClicked": "ElecricPanelOnBlockRightclicked",
+    "onTickUpdate": "ElecricPanelOnTickUpdate",
     "generateFeature": false,
     "restrictionBiomes": [],
     "blocksToReplace": [

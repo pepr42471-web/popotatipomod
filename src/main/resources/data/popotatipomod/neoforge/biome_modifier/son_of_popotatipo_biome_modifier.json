@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": {
+    "type": "popotatipomod:son_of_popotatipo",
+    "weight": 20,
+    "count": 4
+  }
+}

@@ -78,5 +78,9 @@
   "item.popotatipomod.ignati_lapkin_spawn_egg": "Яйцо призыва Игнатия Лапкина",
   "subtitles.ignatilapkin.hurt": "Игнатий Лапкин ранен",
   "subtitles.ignatilapkin.death": "Игнатий Лапкин умер",
-  "subtitles.ignatilapkin.say": "Игнатий Лапкин говорит"
+  "subtitles.ignatilapkin.say": "Игнатий Лапкин говорит",
+  "item.popotatipomod.son_of_popotatipo_spawn_egg": "Son Of Popotatipo Spawn Egg",
+  "entity.popotatipomod.son_of_popotatipo": "Son Of Popotatipo",
+  "item.popotatipomod.tom_pearl_spawn_egg": "Tom Pearl Spawn Egg",
+  "entity.popotatipomod.tom_pearl": "Tom Pearl"
 }

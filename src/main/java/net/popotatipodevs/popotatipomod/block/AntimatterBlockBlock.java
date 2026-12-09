@@ -24,7 +24,7 @@ import javax.annotation.Nullable;
 
 public class AntimatterBlockBlock extends Block {
 	public AntimatterBlockBlock(BlockBehaviour.Properties properties) {
-		super(properties.strength(20f, 1f).requiresCorrectToolForDrops());
+		super(properties.strength(20f, 1f).requiresCorrectToolForDrops().postProcess((bs, br, bp) -> bp).emissiveRendering(bs -> true));
 	}
 
 	@Override

@@ -60,7 +60,7 @@
     "trackingRange": 64,
     "followRange": 16,
     "health": 200,
-    "xpAmount": 5,
+    "xpAmount": 1200,
     "waterMob": false,
     "breatheUnderwater": {
       "fixedValue": false
