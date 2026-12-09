@@ -63,7 +63,7 @@ public class PopotatipomodModItems {
 		POPRATIPIUM_BLOCK = block(PopotatipomodModBlocks.POPRATIPIUM_BLOCK, new Item.Properties().rarity(Rarity.RARE));
 		POPRATIPIUM_RUDA = block(PopotatipomodModBlocks.POPRATIPIUM_RUDA);
 		ANTIMATTER = register("antimatter", AntimatterItem::new);
-		ANTIMATTER_BLOCK = block(PopotatipomodModBlocks.ANTIMATTER_BLOCK);
+		ANTIMATTER_BLOCK = block(PopotatipomodModBlocks.ANTIMATTER_BLOCK, new Item.Properties().rarity(Rarity.EPIC));
 		NUKE = register("nuke", NukeItem::new);
 		TSAR_BOMBA = register("tsar_bomba", TsarBombaItem::new);
 		COPPER_BALL = register("copper_ball", CopperBallItem::new);

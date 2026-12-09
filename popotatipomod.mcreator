@@ -2429,10 +2429,10 @@
       "subtitles.ignatilapkin.hurt": "Игнатий Лапкин ранен",
       "subtitles.ignatilapkin.death": "Игнатий Лапкин умер",
       "subtitles.ignatilapkin.say": "Игнатий Лапкин говорит",
-      "item.popotatipomod.son_of_popotatipo_spawn_egg": "Son Of Popotatipo Spawn Egg",
-      "entity.popotatipomod.son_of_popotatipo": "Son Of Popotatipo",
-      "item.popotatipomod.tom_pearl_spawn_egg": "Tom Pearl Spawn Egg",
-      "entity.popotatipomod.tom_pearl": "Tom Pearl"
+      "item.popotatipomod.son_of_popotatipo_spawn_egg": "Яйцо призыва сына попотатипо",
+      "entity.popotatipomod.son_of_popotatipo": "Сын попотатипо",
+      "item.popotatipomod.tom_pearl_spawn_egg": "Яйцо призыва Тома Перла",
+      "entity.popotatipomod.tom_pearl": "Том Перл"
     }
   },
   "metadata": {
@@ -2459,7 +2459,7 @@
   "workspaceSettings": {
     "modid": "popotatipomod",
     "modName": "popotatipo-mod",
-    "version": "1.0.68 alpha",
+    "version": "1.0.68 alpha langfix",
     "description": "Мод на попотатипо добавляющая не только его",
     "author": "rebliW",
     "websiteURL": "https://t.me/ecrode9295",
